@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Tree
+# Kijun 3.0.0 / Tree
 
-Use `Tree` from `@dsh/focus` with React 19. Browse a hierarchy of expandable items.
+Use `Tree` from `@douglas-agent/kijun` with React 19. Browse a hierarchy of expandable items.
 
 ## Tree example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Tree } from '@dsh/focus'
+import { Tree } from '@douglas-agent/kijun'
 
 export function TreeExample() {
   return (
@@ -21,7 +21,7 @@ export function TreeExample() {
 }
 ```
 
-## Public Tree properties in 2.3.3
+## Public Tree properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -35,9 +35,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Tree locally
 
-Storybook IDs: `focus-tree--default`, `focus-tree--alternative`.
+Storybook IDs: `kijun-tree--default`, `kijun-tree--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Tree --json
-npx --no-install dsh-focus show focus-tree--default --json
+npx --no-install kijun show Tree --json
+npx --no-install kijun show kijun-tree--default --json
 ```

@@ -1,14 +1,14 @@
-# dsh Focus 2.3.3 / Theme
+# Kijun 3.0.0 / Theme
 
-Use `Theme` from `@dsh/focus` with React 19. Apply light or dark mode to a component tree.
+Use `Theme` from `@douglas-agent/kijun` with React 19. Apply light or dark mode to a component tree.
 
 ## Theme example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Theme, Button } from '@dsh/focus'
-import '@dsh/focus/focus.css'
+import { Theme, Button } from '@douglas-agent/kijun'
+import '@douglas-agent/kijun/kijun.css'
 
 export function ThemedApp({
   mode,
@@ -25,7 +25,7 @@ export function ThemedApp({
 }
 ```
 
-## Public Theme properties in 2.3.3
+## Public Theme properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -34,9 +34,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Theme locally
 
-Storybook IDs: `focus-theme--default`, `focus-theme--pair`.
+Storybook IDs: `kijun-theme--default`, `kijun-theme--pair`.
 
 ```sh
-npx --no-install dsh-focus show Theme --json
-npx --no-install dsh-focus show focus-theme--default --json
+npx --no-install kijun show Theme --json
+npx --no-install kijun show kijun-theme--default --json
 ```

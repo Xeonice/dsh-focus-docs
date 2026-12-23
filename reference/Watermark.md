@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Watermark
+# Kijun 3.0.0 / Watermark
 
-Use `Watermark` from `@dsh/focus` with React 19. Mark a preview with attribution or ownership text.
+Use `Watermark` from `@douglas-agent/kijun` with React 19. Mark a preview with attribution or ownership text.
 
 ## Watermark example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Watermark } from '@dsh/focus'
+import { Watermark } from '@douglas-agent/kijun'
 
 export function WatermarkExample() {
   return <Watermark text="预览">示例内容</Watermark>
 }
 ```
 
-## Public Watermark properties in 2.3.3
+## Public Watermark properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -24,9 +24,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Watermark locally
 
-Storybook IDs: `focus-watermark--default`, `focus-watermark--alternative`.
+Storybook IDs: `kijun-watermark--default`, `kijun-watermark--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Watermark --json
-npx --no-install dsh-focus show focus-watermark--default --json
+npx --no-install kijun show Watermark --json
+npx --no-install kijun show kijun-watermark--default --json
 ```

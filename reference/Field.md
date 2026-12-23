@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Field
+# Kijun 3.0.0 / Field
 
-Use `Field` from `@dsh/focus` with React 19. Enter a single line of text with a visible label.
+Use `Field` from `@douglas-agent/kijun` with React 19. Enter a single line of text with a visible label.
 
 ## Field example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Field } from '@dsh/focus'
+import { Field } from '@douglas-agent/kijun'
 
 export function FieldExample() {
   return <Field label="名称" hint="输入便于辨认的名称" required />
 }
 ```
 
-## Public Field properties in 2.3.3
+## Public Field properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -35,9 +35,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Field locally
 
-Storybook IDs: `focus-field--default`, `focus-field--invalid`, `focus-field--read-only`, `focus-field--disabled`.
+Storybook IDs: `kijun-field--default`, `kijun-field--invalid`, `kijun-field--read-only`, `kijun-field--disabled`.
 
 ```sh
-npx --no-install dsh-focus show Field --json
-npx --no-install dsh-focus show focus-field--default --json
+npx --no-install kijun show Field --json
+npx --no-install kijun show kijun-field--default --json
 ```

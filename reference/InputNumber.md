@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / InputNumber
+# Kijun 3.0.0 / InputNumber
 
-Use `InputNumber` from `@dsh/focus` with React 19. Enter a numeric value with suitable bounds.
+Use `InputNumber` from `@douglas-agent/kijun` with React 19. Enter a numeric value with suitable bounds.
 
 ## InputNumber example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { InputNumber } from '@dsh/focus'
+import { InputNumber } from '@douglas-agent/kijun'
 
 export function InputNumberExample() {
   return <InputNumber label="数量" />
 }
 ```
 
-## Public InputNumber properties in 2.3.3
+## Public InputNumber properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -36,9 +36,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check InputNumber locally
 
-Storybook IDs: `focus-inputnumber--default`, `focus-inputnumber--alternative`.
+Storybook IDs: `kijun-inputnumber--default`, `kijun-inputnumber--alternative`.
 
 ```sh
-npx --no-install dsh-focus show InputNumber --json
-npx --no-install dsh-focus show focus-inputnumber--default --json
+npx --no-install kijun show InputNumber --json
+npx --no-install kijun show kijun-inputnumber--default --json
 ```

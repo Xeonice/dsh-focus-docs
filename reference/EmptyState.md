@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / EmptyState
+# Kijun 3.0.0 / EmptyState
 
-Use `EmptyState` from `@dsh/focus` with React 19. Explain why a view is empty and offer a useful next step.
+Use `EmptyState` from `@douglas-agent/kijun` with React 19. Explain why a view is empty and offer a useful next step.
 
 ## EmptyState example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { EmptyState } from '@dsh/focus'
+import { EmptyState } from '@douglas-agent/kijun'
 
 export function EmptyStateExample() {
   return <EmptyState title="没有匹配的记录" />
 }
 ```
 
-## Public EmptyState properties in 2.3.3
+## Public EmptyState properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -25,9 +25,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check EmptyState locally
 
-Storybook IDs: `focus-emptystate--default`, `focus-emptystate--filtered`, `focus-emptystate--restricted`, `focus-emptystate--missing`.
+Storybook IDs: `kijun-emptystate--default`, `kijun-emptystate--filtered`, `kijun-emptystate--restricted`, `kijun-emptystate--missing`.
 
 ```sh
-npx --no-install dsh-focus show EmptyState --json
-npx --no-install dsh-focus show focus-emptystate--default --json
+npx --no-install kijun show EmptyState --json
+npx --no-install kijun show kijun-emptystate--default --json
 ```

@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Notice
+# Kijun 3.0.0 / Notice
 
-Use `Notice` from `@dsh/focus` with React 19. Explain the impact of an event near the affected content.
+Use `Notice` from `@douglas-agent/kijun` with React 19. Explain the impact of an event near the affected content.
 
 ## Notice example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Notice } from '@dsh/focus'
+import { Notice } from '@douglas-agent/kijun'
 
 export function NoticeExample() {
   return <Notice title="草稿已保存">可稍后继续编辑。</Notice>
 }
 ```
 
-## Public Notice properties in 2.3.3
+## Public Notice properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -27,9 +27,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Notice locally
 
-Storybook IDs: `focus-notice--default`, `focus-notice--warning`, `focus-notice--success`, `focus-notice--error`.
+Storybook IDs: `kijun-notice--default`, `kijun-notice--warning`, `kijun-notice--success`, `kijun-notice--error`.
 
 ```sh
-npx --no-install dsh-focus show Notice --json
-npx --no-install dsh-focus show focus-notice--default --json
+npx --no-install kijun show Notice --json
+npx --no-install kijun show kijun-notice--default --json
 ```

@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Splitter
+# Kijun 3.0.0 / Splitter
 
-Use `Splitter` from `@dsh/focus` with React 19. Resize adjacent panels with a labelled divider.
+Use `Splitter` from `@douglas-agent/kijun` with React 19. Resize adjacent panels with a labelled divider.
 
 ## Splitter example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Splitter } from '@dsh/focus'
+import { Splitter } from '@douglas-agent/kijun'
 
 export function SplitterExample() {
   return <Splitter label="调整面板" first="列表" second="详情" />
 }
 ```
 
-## Public Splitter properties in 2.3.3
+## Public Splitter properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -29,9 +29,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Splitter locally
 
-Storybook IDs: `focus-splitter--default`, `focus-splitter--alternative`.
+Storybook IDs: `kijun-splitter--default`, `kijun-splitter--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Splitter --json
-npx --no-install dsh-focus show focus-splitter--default --json
+npx --no-install kijun show Splitter --json
+npx --no-install kijun show kijun-splitter--default --json
 ```

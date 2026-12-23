@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Statistic
+# Kijun 3.0.0 / Statistic
 
-Use `Statistic` from `@dsh/focus` with React 19. Display a labelled metric.
+Use `Statistic` from `@douglas-agent/kijun` with React 19. Display a labelled metric.
 
 ## Statistic example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Statistic } from '@dsh/focus'
+import { Statistic } from '@douglas-agent/kijun'
 
 export function StatisticExample() {
   return <Statistic label="待处理" value={12} />
 }
 ```
 
-## Public Statistic properties in 2.3.3
+## Public Statistic properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -27,9 +27,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Statistic locally
 
-Storybook IDs: `focus-statistic--default`, `focus-statistic--alternative`.
+Storybook IDs: `kijun-statistic--default`, `kijun-statistic--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Statistic --json
-npx --no-install dsh-focus show focus-statistic--default --json
+npx --no-install kijun show Statistic --json
+npx --no-install kijun show kijun-statistic--default --json
 ```

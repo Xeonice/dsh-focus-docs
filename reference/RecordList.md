@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / RecordList
+# Kijun 3.0.0 / RecordList
 
-Use `RecordList` from `@dsh/focus` with React 19. Show a list of related records.
+Use `RecordList` from `@douglas-agent/kijun` with React 19. Show a list of related records.
 
 ## RecordList example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { RecordList } from '@dsh/focus'
+import { RecordList } from '@douglas-agent/kijun'
 
 export function RecordListExample() {
   return <RecordList label="记录" items={[{ id: 'a', title: '记录一' }]} />
 }
 ```
 
-## Public RecordList properties in 2.3.3
+## Public RecordList properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -24,9 +24,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check RecordList locally
 
-Storybook IDs: `focus-recordlist--default`, `focus-recordlist--alternative`.
+Storybook IDs: `kijun-recordlist--default`, `kijun-recordlist--alternative`.
 
 ```sh
-npx --no-install dsh-focus show RecordList --json
-npx --no-install dsh-focus show focus-recordlist--default --json
+npx --no-install kijun show RecordList --json
+npx --no-install kijun show kijun-recordlist--default --json
 ```

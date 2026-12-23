@@ -1,14 +1,14 @@
-# dsh Focus 2.3.3 / Dropdown
+# Kijun 3.0.0 / Dropdown
 
-Use `Dropdown` from `@dsh/focus` with React 19. Present a list of actions from a labelled trigger.
+Use `Dropdown` from `@douglas-agent/kijun` with React 19. Present a list of actions from a labelled trigger.
 
 ## Dropdown example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
 import { useState } from 'react'
-import { Dropdown } from '@dsh/focus'
+import { Dropdown } from '@douglas-agent/kijun'
 
 export function DropdownExample() {
   const [value, setValue] = useState('all')
@@ -26,7 +26,7 @@ export function DropdownExample() {
 }
 ```
 
-## Public Dropdown properties in 2.3.3
+## Public Dropdown properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -46,9 +46,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Dropdown locally
 
-Storybook IDs: `focus-dropdown--default`, `focus-dropdown--alternative`.
+Storybook IDs: `kijun-dropdown--default`, `kijun-dropdown--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Dropdown --json
-npx --no-install dsh-focus show focus-dropdown--default --json
+npx --no-install kijun show Dropdown --json
+npx --no-install kijun show kijun-dropdown--default --json
 ```

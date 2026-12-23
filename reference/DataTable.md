@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / DataTable
+# Kijun 3.0.0 / DataTable
 
-Use `DataTable` from `@dsh/focus` with React 19. Compare structured rows with headers, a caption and stable row keys.
+Use `DataTable` from `@douglas-agent/kijun` with React 19. Compare structured rows with headers, a caption and stable row keys.
 
 ## DataTable example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { DataTable } from '@dsh/focus'
+import { DataTable } from '@douglas-agent/kijun'
 
 export function DataTableExample() {
   return (
@@ -21,7 +21,7 @@ export function DataTableExample() {
 }
 ```
 
-## Public DataTable properties in 2.3.3
+## Public DataTable properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -38,9 +38,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check DataTable locally
 
-Storybook IDs: `focus-datatable--default`, `focus-datatable--empty`, `focus-datatable--fixed`, `focus-datatable--responsive`.
+Storybook IDs: `kijun-datatable--default`, `kijun-datatable--empty`, `kijun-datatable--fixed`, `kijun-datatable--responsive`.
 
 ```sh
-npx --no-install dsh-focus show DataTable --json
-npx --no-install dsh-focus show focus-datatable--default --json
+npx --no-install kijun show DataTable --json
+npx --no-install kijun show kijun-datatable--default --json
 ```

@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / ConfigProvider
+# Kijun 3.0.0 / ConfigProvider
 
-Use `ConfigProvider` from `@dsh/focus` with React 19. Share interface defaults across an application or local preview.
+Use `ConfigProvider` from `@douglas-agent/kijun` with React 19. Share interface defaults across an application or local preview.
 
 ## ConfigProvider example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { ConfigProvider } from '@dsh/focus'
+import { ConfigProvider } from '@douglas-agent/kijun'
 
 export function ConfigProviderExample() {
   return (
@@ -18,7 +18,7 @@ export function ConfigProviderExample() {
 }
 ```
 
-## Public ConfigProvider properties in 2.3.3
+## Public ConfigProvider properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -31,9 +31,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check ConfigProvider locally
 
-Storybook IDs: `focus-configprovider--default`, `focus-configprovider--alternative`.
+Storybook IDs: `kijun-configprovider--default`, `kijun-configprovider--alternative`.
 
 ```sh
-npx --no-install dsh-focus show ConfigProvider --json
-npx --no-install dsh-focus show focus-configprovider--default --json
+npx --no-install kijun show ConfigProvider --json
+npx --no-install kijun show kijun-configprovider--default --json
 ```

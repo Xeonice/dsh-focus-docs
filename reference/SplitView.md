@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / SplitView
+# Kijun 3.0.0 / SplitView
 
-Use `SplitView` from `@dsh/focus` with React 19. Place a selectable queue beside its detail panel. Connect the queue controls to the panel ID.
+Use `SplitView` from `@douglas-agent/kijun` with React 19. Place a selectable queue beside its detail panel. Connect the queue controls to the panel ID.
 
 ## SplitView example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { SplitView } from '@dsh/focus'
+import { SplitView } from '@douglas-agent/kijun'
 
 export function SplitViewExample() {
   return (
@@ -18,7 +18,7 @@ export function SplitViewExample() {
 }
 ```
 
-## Public SplitView properties in 2.3.3
+## Public SplitView properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -31,9 +31,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check SplitView locally
 
-Storybook IDs: `focus-splitview--default`, `focus-splitview--empty`.
+Storybook IDs: `kijun-splitview--default`, `kijun-splitview--empty`.
 
 ```sh
-npx --no-install dsh-focus show SplitView --json
-npx --no-install dsh-focus show focus-splitview--default --json
+npx --no-install kijun show SplitView --json
+npx --no-install kijun show kijun-splitview--default --json
 ```

@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Cascader
+# Kijun 3.0.0 / Cascader
 
-Use `Cascader` from `@dsh/focus` with React 19. Select a hierarchical path one level at a time.
+Use `Cascader` from `@douglas-agent/kijun` with React 19. Select a hierarchical path one level at a time.
 
 ## Cascader example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Cascader } from '@dsh/focus'
+import { Cascader } from '@douglas-agent/kijun'
 
 export function CascaderExample() {
   return (
@@ -21,7 +21,7 @@ export function CascaderExample() {
 }
 ```
 
-## Public Cascader properties in 2.3.3
+## Public Cascader properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -34,9 +34,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Cascader locally
 
-Storybook IDs: `focus-cascader--default`, `focus-cascader--alternative`.
+Storybook IDs: `kijun-cascader--default`, `kijun-cascader--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Cascader --json
-npx --no-install dsh-focus show focus-cascader--default --json
+npx --no-install kijun show Cascader --json
+npx --no-install kijun show kijun-cascader--default --json
 ```

@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / IconButton
+# Kijun 3.0.0 / IconButton
 
-Use `IconButton` from `@dsh/focus` with React 19. Give an icon-only action a name that screen readers can announce.
+Use `IconButton` from `@douglas-agent/kijun` with React 19. Give an icon-only action a name that screen readers can announce.
 
 ## IconButton example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { IconButton, Icon } from '@dsh/focus'
+import { IconButton, Icon } from '@douglas-agent/kijun'
 
 export function IconButtonExample({ act }: { act: () => void }) {
   return (
@@ -18,7 +18,7 @@ export function IconButtonExample({ act }: { act: () => void }) {
 }
 ```
 
-## Public IconButton properties in 2.3.3
+## Public IconButton properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -35,9 +35,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check IconButton locally
 
-Storybook IDs: `focus-iconbutton--default`, `focus-iconbutton--toggle`, `focus-iconbutton--disabled`.
+Storybook IDs: `kijun-iconbutton--default`, `kijun-iconbutton--toggle`, `kijun-iconbutton--disabled`.
 
 ```sh
-npx --no-install dsh-focus show IconButton --json
-npx --no-install dsh-focus show focus-iconbutton--default --json
+npx --no-install kijun show IconButton --json
+npx --no-install kijun show kijun-iconbutton--default --json
 ```

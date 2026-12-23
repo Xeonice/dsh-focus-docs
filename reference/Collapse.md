@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Collapse
+# Kijun 3.0.0 / Collapse
 
-Use `Collapse` from `@dsh/focus` with React 19. Disclose additional information under a title.
+Use `Collapse` from `@douglas-agent/kijun` with React 19. Disclose additional information under a title.
 
 ## Collapse example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Collapse } from '@dsh/focus'
+import { Collapse } from '@douglas-agent/kijun'
 
 export function CollapseExample() {
   return <Collapse title="查看说明">这里显示补充信息。</Collapse>
 }
 ```
 
-## Public Collapse properties in 2.3.3
+## Public Collapse properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -29,9 +29,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Collapse locally
 
-Storybook IDs: `focus-collapse--default`, `focus-collapse--alternative`.
+Storybook IDs: `kijun-collapse--default`, `kijun-collapse--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Collapse --json
-npx --no-install dsh-focus show focus-collapse--default --json
+npx --no-install kijun show Collapse --json
+npx --no-install kijun show kijun-collapse--default --json
 ```

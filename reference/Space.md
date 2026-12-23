@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Space
+# Kijun 3.0.0 / Space
 
-Use `Space` from `@dsh/focus` with React 19. Apply consistent spacing between related elements.
+Use `Space` from `@douglas-agent/kijun` with React 19. Apply consistent spacing between related elements.
 
 ## Space example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Space } from '@dsh/focus'
+import { Space } from '@douglas-agent/kijun'
 
 export function SpaceExample() {
   return (
@@ -19,7 +19,7 @@ export function SpaceExample() {
 }
 ```
 
-## Public Space properties in 2.3.3
+## Public Space properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -30,9 +30,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Space locally
 
-Storybook IDs: `focus-space--default`, `focus-space--alternative`.
+Storybook IDs: `kijun-space--default`, `kijun-space--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Space --json
-npx --no-install dsh-focus show focus-space--default --json
+npx --no-install kijun show Space --json
+npx --no-install kijun show kijun-space--default --json
 ```

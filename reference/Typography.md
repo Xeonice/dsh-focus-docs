@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Typography
+# Kijun 3.0.0 / Typography
 
-Use `Typography` from `@dsh/focus` with React 19. Set the hierarchy for titles, body content and supporting text.
+Use `Typography` from `@douglas-agent/kijun` with React 19. Set the hierarchy for titles, body content and supporting text.
 
 ## Typography example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Typography } from '@dsh/focus'
+import { Typography } from '@douglas-agent/kijun'
 
 export function TypographyExample() {
   return <Typography>项目摘要</Typography>
 }
 ```
 
-## Public Typography properties in 2.3.3
+## Public Typography properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -29,9 +29,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Typography locally
 
-Storybook IDs: `focus-typography--default`, `focus-typography--alternative`.
+Storybook IDs: `kijun-typography--default`, `kijun-typography--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Typography --json
-npx --no-install dsh-focus show focus-typography--default --json
+npx --no-install kijun show Typography --json
+npx --no-install kijun show kijun-typography--default --json
 ```

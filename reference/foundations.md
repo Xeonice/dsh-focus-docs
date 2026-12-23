@@ -1,4 +1,4 @@
-# dsh Focus 2.3.3 / Shared design rules
+# Kijun 3.0.0 / Shared design rules
 
 Use the same monochrome hierarchy in the workspace and administration screens. Reserve semantic color for state and accompany it with text. Use the installed Theme component for light and dark mode. Never override token values or rely on internal class names.
 
@@ -14,7 +14,7 @@ Use the same monochrome hierarchy in the workspace and administration screens. R
 ## Inspect values in the installed version
 
 ```sh
-npx --no-install dsh-focus token queue-selected --json
+npx --no-install kijun token queue-selected --json
 ```
 
 ## Review a change

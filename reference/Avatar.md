@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Avatar
+# Kijun 3.0.0 / Avatar
 
-Use `Avatar` from `@dsh/focus` with React 19. Represent a named person or account.
+Use `Avatar` from `@douglas-agent/kijun` with React 19. Represent a named person or account.
 
 ## Avatar example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Avatar } from '@dsh/focus'
+import { Avatar } from '@douglas-agent/kijun'
 
 export function AvatarExample() {
   return <Avatar name="示例" />
 }
 ```
 
-## Public Avatar properties in 2.3.3
+## Public Avatar properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -26,9 +26,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Avatar locally
 
-Storybook IDs: `focus-avatar--default`, `focus-avatar--alternative`.
+Storybook IDs: `kijun-avatar--default`, `kijun-avatar--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Avatar --json
-npx --no-install dsh-focus show focus-avatar--default --json
+npx --no-install kijun show Avatar --json
+npx --no-install kijun show kijun-avatar--default --json
 ```

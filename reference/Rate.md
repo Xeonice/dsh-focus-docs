@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Rate
+# Kijun 3.0.0 / Rate
 
-Use `Rate` from `@dsh/focus` with React 19. Collect a rating.
+Use `Rate` from `@douglas-agent/kijun` with React 19. Collect a rating.
 
 ## Rate example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Rate } from '@dsh/focus'
+import { Rate } from '@douglas-agent/kijun'
 
 export function RateExample() {
   return <Rate label="有用程度" />
 }
 ```
 
-## Public Rate properties in 2.3.3
+## Public Rate properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -28,9 +28,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Rate locally
 
-Storybook IDs: `focus-rate--default`, `focus-rate--alternative`.
+Storybook IDs: `kijun-rate--default`, `kijun-rate--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Rate --json
-npx --no-install dsh-focus show focus-rate--default --json
+npx --no-install kijun show Rate --json
+npx --no-install kijun show kijun-rate--default --json
 ```

@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Form
+# Kijun 3.0.0 / Form
 
-Use `Form` from `@dsh/focus` with React 19. Group inputs, validation and submission in a labelled form.
+Use `Form` from `@douglas-agent/kijun` with React 19. Group inputs, validation and submission in a labelled form.
 
 ## Form example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Form, Field } from '@dsh/focus'
+import { Form, Field } from '@douglas-agent/kijun'
 
 export function FormExample({ act }: { act: () => void }) {
   return (
@@ -18,7 +18,7 @@ export function FormExample({ act }: { act: () => void }) {
 }
 ```
 
-## Public Form properties in 2.3.3
+## Public Form properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -33,9 +33,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Form locally
 
-Storybook IDs: `focus-form--default`, `focus-form--alternative`, `focus-form--submit-disabled`.
+Storybook IDs: `kijun-form--default`, `kijun-form--alternative`, `kijun-form--submit-disabled`.
 
 ```sh
-npx --no-install dsh-focus show Form --json
-npx --no-install dsh-focus show focus-form--default --json
+npx --no-install kijun show Form --json
+npx --no-install kijun show kijun-form--default --json
 ```

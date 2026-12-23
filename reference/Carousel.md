@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Carousel
+# Kijun 3.0.0 / Carousel
 
-Use `Carousel` from `@dsh/focus` with React 19. Move between related slides.
+Use `Carousel` from `@douglas-agent/kijun` with React 19. Move between related slides.
 
 ## Carousel example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Carousel } from '@dsh/focus'
+import { Carousel } from '@douglas-agent/kijun'
 
 export function CarouselExample() {
   return <Carousel label="说明" items={['第一步', '第二步']} />
 }
 ```
 
-## Public Carousel properties in 2.3.3
+## Public Carousel properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -26,9 +26,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Carousel locally
 
-Storybook IDs: `focus-carousel--default`, `focus-carousel--alternative`.
+Storybook IDs: `kijun-carousel--default`, `kijun-carousel--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Carousel --json
-npx --no-install dsh-focus show focus-carousel--default --json
+npx --no-install kijun show Carousel --json
+npx --no-install kijun show kijun-carousel--default --json
 ```

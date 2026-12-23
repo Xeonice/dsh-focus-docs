@@ -1,14 +1,14 @@
-# dsh Focus 2.3.3 / ChartCursor
+# Kijun 3.0.0 / ChartCursor
 
-Use `ChartCursor` from `@dsh/focus` with React 19. Inspect a point or bucket in a chart with keyboard support.
+Use `ChartCursor` from `@douglas-agent/kijun` with React 19. Inspect a point or bucket in a chart with keyboard support.
 
 ## ChartCursor example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
 import { useState } from 'react'
-import { ChartCursor } from '@dsh/focus'
+import { ChartCursor } from '@douglas-agent/kijun'
 
 export function ChartCursorExample() {
   const [value, setValue] = useState(0)
@@ -26,7 +26,7 @@ export function ChartCursorExample() {
 }
 ```
 
-## Public ChartCursor properties in 2.3.3
+## Public ChartCursor properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -42,9 +42,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check ChartCursor locally
 
-Storybook IDs: `focus-chartcursor--default`, `focus-chartcursor--first-point`.
+Storybook IDs: `kijun-chartcursor--default`, `kijun-chartcursor--first-point`.
 
 ```sh
-npx --no-install dsh-focus show ChartCursor --json
-npx --no-install dsh-focus show focus-chartcursor--default --json
+npx --no-install kijun show ChartCursor --json
+npx --no-install kijun show kijun-chartcursor--default --json
 ```

@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Switch
+# Kijun 3.0.0 / Switch
 
-Use `Switch` from `@dsh/focus` with React 19. Apply a reversible, low-risk binary setting immediately.
+Use `Switch` from `@douglas-agent/kijun` with React 19. Apply a reversible, low-risk binary setting immediately.
 
 ## Switch example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Switch } from '@dsh/focus'
+import { Switch } from '@douglas-agent/kijun'
 
 export function SwitchExample() {
   return <Switch label="显示行号" />
 }
 ```
 
-## Public Switch properties in 2.3.3
+## Public Switch properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -26,9 +26,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Switch locally
 
-Storybook IDs: `focus-switch--default`, `focus-switch--off`, `focus-switch--locked`.
+Storybook IDs: `kijun-switch--default`, `kijun-switch--off`, `kijun-switch--locked`.
 
 ```sh
-npx --no-install dsh-focus show Switch --json
-npx --no-install dsh-focus show focus-switch--default --json
+npx --no-install kijun show Switch --json
+npx --no-install kijun show kijun-switch--default --json
 ```

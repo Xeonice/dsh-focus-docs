@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Badge
+# Kijun 3.0.0 / Badge
 
-Use `Badge` from `@dsh/focus` with React 19. Display a count with an accessible description.
+Use `Badge` from `@douglas-agent/kijun` with React 19. Display a count with an accessible description.
 
 ## Badge example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Badge } from '@dsh/focus'
+import { Badge } from '@douglas-agent/kijun'
 
 export function BadgeExample() {
   return <Badge label="待处理" count={2} />
 }
 ```
 
-## Public Badge properties in 2.3.3
+## Public Badge properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -27,9 +27,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Badge locally
 
-Storybook IDs: `focus-badge--default`, `focus-badge--alternative`.
+Storybook IDs: `kijun-badge--default`, `kijun-badge--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Badge --json
-npx --no-install dsh-focus show focus-badge--default --json
+npx --no-install kijun show Badge --json
+npx --no-install kijun show kijun-badge--default --json
 ```

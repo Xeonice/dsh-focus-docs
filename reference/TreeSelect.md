@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / TreeSelect
+# Kijun 3.0.0 / TreeSelect
 
-Use `TreeSelect` from `@dsh/focus` with React 19. Pick a value from hierarchical options.
+Use `TreeSelect` from `@douglas-agent/kijun` with React 19. Pick a value from hierarchical options.
 
 ## TreeSelect example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { TreeSelect } from '@dsh/focus'
+import { TreeSelect } from '@douglas-agent/kijun'
 
 export function TreeSelectExample() {
   return (
@@ -21,7 +21,7 @@ export function TreeSelectExample() {
 }
 ```
 
-## Public TreeSelect properties in 2.3.3
+## Public TreeSelect properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -34,9 +34,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check TreeSelect locally
 
-Storybook IDs: `focus-treeselect--default`, `focus-treeselect--alternative`.
+Storybook IDs: `kijun-treeselect--default`, `kijun-treeselect--alternative`.
 
 ```sh
-npx --no-install dsh-focus show TreeSelect --json
-npx --no-install dsh-focus show focus-treeselect--default --json
+npx --no-install kijun show TreeSelect --json
+npx --no-install kijun show kijun-treeselect--default --json
 ```

@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Popover
+# Kijun 3.0.0 / Popover
 
-Use `Popover` from `@dsh/focus` with React 19. Show contextual information near a trigger.
+Use `Popover` from `@douglas-agent/kijun` with React 19. Show contextual information near a trigger.
 
 ## Popover example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Popover } from '@dsh/focus'
+import { Popover } from '@douglas-agent/kijun'
 
 export function PopoverExample() {
   return (
@@ -18,7 +18,7 @@ export function PopoverExample() {
 }
 ```
 
-## Public Popover properties in 2.3.3
+## Public Popover properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -28,9 +28,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Popover locally
 
-Storybook IDs: `focus-popover--default`, `focus-popover--alternative`.
+Storybook IDs: `kijun-popover--default`, `kijun-popover--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Popover --json
-npx --no-install dsh-focus show focus-popover--default --json
+npx --no-install kijun show Popover --json
+npx --no-install kijun show kijun-popover--default --json
 ```

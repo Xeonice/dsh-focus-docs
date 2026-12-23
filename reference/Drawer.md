@@ -1,14 +1,14 @@
-# dsh Focus 2.3.3 / Drawer
+# Kijun 3.0.0 / Drawer
 
-Use `Drawer` from `@dsh/focus` with React 19. Inspect details without losing the underlying list. Backdrop dismissal defaults to cancellation.
+Use `Drawer` from `@douglas-agent/kijun` with React 19. Inspect details without losing the underlying list. Backdrop dismissal defaults to cancellation.
 
 ## Drawer example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
 import { useState } from 'react'
-import { Drawer, Button } from '@dsh/focus'
+import { Drawer, Button } from '@douglas-agent/kijun'
 
 export function DrawerExample() {
   const [value, setValue] = useState(false)
@@ -23,7 +23,7 @@ export function DrawerExample() {
 }
 ```
 
-## Public Drawer properties in 2.3.3
+## Public Drawer properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -43,9 +43,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Drawer locally
 
-Storybook IDs: `focus-drawer--default`, `focus-drawer--alternative`.
+Storybook IDs: `kijun-drawer--default`, `kijun-drawer--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Drawer --json
-npx --no-install dsh-focus show focus-drawer--default --json
+npx --no-install kijun show Drawer --json
+npx --no-install kijun show kijun-drawer--default --json
 ```

@@ -1,14 +1,14 @@
-# dsh Focus 2.3.3 / Dialog
+# Kijun 3.0.0 / Dialog
 
-Use `Dialog` from `@dsh/focus` with React 19. Confirm a decision in a modal. Backdrop dismissal requests cancellation by default. Set dismissOnBackdrop to false to disable that path. The ReviewReason example preserves an editable reason when the dialog closes. Set scope to a stable key derived from the actor, project, environment, request and revision. When this identity changes, React remounts ReasonDraft and clears the text. Clear one-time confirmation words on close.
+Use `Dialog` from `@douglas-agent/kijun` with React 19. Confirm a decision in a modal. Backdrop dismissal requests cancellation by default. Set dismissOnBackdrop to false to disable that path. The ReviewReason example preserves an editable reason when the dialog closes. Set scope to a stable key derived from the actor, project, environment, request and revision. When this identity changes, React remounts ReasonDraft and clears the text. Clear one-time confirmation words on close.
 
 ## Dialog example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
 import { useState } from 'react'
-import { Button, Dialog, TextArea } from '@dsh/focus'
+import { Button, Dialog, TextArea } from '@douglas-agent/kijun'
 
 // Mount one editor per request revision. A changed scope starts a fresh draft.
 export function ReviewReason({ scope }: { scope: string }) {
@@ -41,7 +41,7 @@ function ReasonDraft() {
 }
 ```
 
-## Public Dialog properties in 2.3.3
+## Public Dialog properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -61,9 +61,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Dialog locally
 
-Storybook IDs: `focus-dialog--default`, `focus-dialog--typed`, `focus-dialog--busy`, `focus-dialog--draft`.
+Storybook IDs: `kijun-dialog--default`, `kijun-dialog--typed`, `kijun-dialog--busy`, `kijun-dialog--draft`.
 
 ```sh
-npx --no-install dsh-focus show Dialog --json
-npx --no-install dsh-focus show focus-dialog--default --json
+npx --no-install kijun show Dialog --json
+npx --no-install kijun show kijun-dialog--default --json
 ```

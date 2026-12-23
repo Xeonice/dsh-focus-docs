@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Slider
+# Kijun 3.0.0 / Slider
 
-Use `Slider` from `@dsh/focus` with React 19. Adjust a numeric value along a range.
+Use `Slider` from `@douglas-agent/kijun` with React 19. Adjust a numeric value along a range.
 
 ## Slider example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Slider } from '@dsh/focus'
+import { Slider } from '@douglas-agent/kijun'
 
 export function SliderExample() {
   return <Slider label="缩放" />
 }
 ```
 
-## Public Slider properties in 2.3.3
+## Public Slider properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -32,9 +32,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Slider locally
 
-Storybook IDs: `focus-slider--default`, `focus-slider--alternative`.
+Storybook IDs: `kijun-slider--default`, `kijun-slider--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Slider --json
-npx --no-install dsh-focus show focus-slider--default --json
+npx --no-install kijun show Slider --json
+npx --no-install kijun show kijun-slider--default --json
 ```

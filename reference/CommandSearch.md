@@ -1,14 +1,14 @@
-# dsh Focus 2.3.3 / CommandSearch
+# Kijun 3.0.0 / CommandSearch
 
-Use `CommandSearch` from `@dsh/focus` with React 19. Search visible commands and select one result.
+Use `CommandSearch` from `@douglas-agent/kijun` with React 19. Search visible commands and select one result.
 
 ## CommandSearch example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
 import { useState } from 'react'
-import { CommandSearch } from '@dsh/focus'
+import { CommandSearch } from '@douglas-agent/kijun'
 
 export function CommandSearchExample({ act }: { act: (id: string) => void }) {
   const [value, setValue] = useState('')
@@ -27,7 +27,7 @@ export function CommandSearchExample({ act }: { act: (id: string) => void }) {
 }
 ```
 
-## Public CommandSearch properties in 2.3.3
+## Public CommandSearch properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -44,9 +44,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check CommandSearch locally
 
-Storybook IDs: `focus-commandsearch--default`, `focus-commandsearch--no-match`.
+Storybook IDs: `kijun-commandsearch--default`, `kijun-commandsearch--no-match`.
 
 ```sh
-npx --no-install dsh-focus show CommandSearch --json
-npx --no-install dsh-focus show focus-commandsearch--default --json
+npx --no-install kijun show CommandSearch --json
+npx --no-install kijun show kijun-commandsearch--default --json
 ```

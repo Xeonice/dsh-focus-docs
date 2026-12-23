@@ -1,14 +1,14 @@
-# dsh Focus 2.3.3 / SegmentedControl
+# Kijun 3.0.0 / SegmentedControl
 
-Use `SegmentedControl` from `@dsh/focus` with React 19. Switch between a short set of mutually exclusive filters.
+Use `SegmentedControl` from `@douglas-agent/kijun` with React 19. Switch between a short set of mutually exclusive filters.
 
 ## SegmentedControl example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
 import { useState } from 'react'
-import { SegmentedControl } from '@dsh/focus'
+import { SegmentedControl } from '@douglas-agent/kijun'
 
 export function SegmentedControlExample() {
   const [value, setValue] = useState('all')
@@ -26,7 +26,7 @@ export function SegmentedControlExample() {
 }
 ```
 
-## Public SegmentedControl properties in 2.3.3
+## Public SegmentedControl properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -38,9 +38,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check SegmentedControl locally
 
-Storybook IDs: `focus-segmentedcontrol--default`, `focus-segmentedcontrol--unavailable`.
+Storybook IDs: `kijun-segmentedcontrol--default`, `kijun-segmentedcontrol--unavailable`.
 
 ```sh
-npx --no-install dsh-focus show SegmentedControl --json
-npx --no-install dsh-focus show focus-segmentedcontrol--default --json
+npx --no-install kijun show SegmentedControl --json
+npx --no-install kijun show kijun-segmentedcontrol--default --json
 ```

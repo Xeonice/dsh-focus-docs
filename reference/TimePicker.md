@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / TimePicker
+# Kijun 3.0.0 / TimePicker
 
-Use `TimePicker` from `@dsh/focus` with React 19. Select a time of day.
+Use `TimePicker` from `@douglas-agent/kijun` with React 19. Select a time of day.
 
 ## TimePicker example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { TimePicker } from '@dsh/focus'
+import { TimePicker } from '@douglas-agent/kijun'
 
 export function TimePickerExample() {
   return <TimePicker label="开始时间" />
 }
 ```
 
-## Public TimePicker properties in 2.3.3
+## Public TimePicker properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -33,9 +33,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check TimePicker locally
 
-Storybook IDs: `focus-timepicker--default`, `focus-timepicker--alternative`.
+Storybook IDs: `kijun-timepicker--default`, `kijun-timepicker--alternative`.
 
 ```sh
-npx --no-install dsh-focus show TimePicker --json
-npx --no-install dsh-focus show focus-timepicker--default --json
+npx --no-install kijun show TimePicker --json
+npx --no-install kijun show kijun-timepicker--default --json
 ```

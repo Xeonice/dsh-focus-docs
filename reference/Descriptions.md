@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Descriptions
+# Kijun 3.0.0 / Descriptions
 
-Use `Descriptions` from `@dsh/focus` with React 19. Show labelled values for a single entity.
+Use `Descriptions` from `@douglas-agent/kijun` with React 19. Show labelled values for a single entity.
 
 ## Descriptions example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Descriptions } from '@dsh/focus'
+import { Descriptions } from '@douglas-agent/kijun'
 
 export function DescriptionsExample() {
   return <Descriptions items={[{ label: '范围', value: '当前项目' }]} />
 }
 ```
 
-## Public Descriptions properties in 2.3.3
+## Public Descriptions properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -25,9 +25,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Descriptions locally
 
-Storybook IDs: `focus-descriptions--default`, `focus-descriptions--alternative`.
+Storybook IDs: `kijun-descriptions--default`, `kijun-descriptions--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Descriptions --json
-npx --no-install dsh-focus show focus-descriptions--default --json
+npx --no-install kijun show Descriptions --json
+npx --no-install kijun show kijun-descriptions--default --json
 ```

@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Affix
+# Kijun 3.0.0 / Affix
 
-Use `Affix` from `@dsh/focus` with React 19. Keep a control visible within a scrolling section.
+Use `Affix` from `@douglas-agent/kijun` with React 19. Keep a control visible within a scrolling section.
 
 ## Affix example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Affix } from '@dsh/focus'
+import { Affix } from '@douglas-agent/kijun'
 
 export function AffixExample() {
   return <Affix>筛选条件</Affix>
 }
 ```
 
-## Public Affix properties in 2.3.3
+## Public Affix properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -24,9 +24,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Affix locally
 
-Storybook IDs: `focus-affix--default`, `focus-affix--alternative`.
+Storybook IDs: `kijun-affix--default`, `kijun-affix--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Affix --json
-npx --no-install dsh-focus show focus-affix--default --json
+npx --no-install kijun show Affix --json
+npx --no-install kijun show kijun-affix--default --json
 ```

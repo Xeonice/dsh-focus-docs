@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Tour
+# Kijun 3.0.0 / Tour
 
-Use `Tour` from `@dsh/focus` with React 19. Explain parts of an existing interface in sequence.
+Use `Tour` from `@douglas-agent/kijun` with React 19. Explain parts of an existing interface in sequence.
 
 ## Tour example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Tour } from '@dsh/focus'
+import { Tour } from '@douglas-agent/kijun'
 
 export function TourExample() {
   return (
@@ -22,7 +22,7 @@ export function TourExample() {
 }
 ```
 
-## Public Tour properties in 2.3.3
+## Public Tour properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -33,9 +33,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Tour locally
 
-Storybook IDs: `focus-tour--default`, `focus-tour--alternative`.
+Storybook IDs: `kijun-tour--default`, `kijun-tour--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Tour --json
-npx --no-install dsh-focus show focus-tour--default --json
+npx --no-install kijun show Tour --json
+npx --no-install kijun show kijun-tour--default --json
 ```

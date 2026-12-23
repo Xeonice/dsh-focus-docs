@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / VirtualList
+# Kijun 3.0.0 / VirtualList
 
-Use `VirtualList` from `@dsh/focus` with React 19. Render a window of a large collection.
+Use `VirtualList` from `@douglas-agent/kijun` with React 19. Render a window of a large collection.
 
 ## VirtualList example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { VirtualList } from '@dsh/focus'
+import { VirtualList } from '@douglas-agent/kijun'
 
 export function VirtualListExample() {
   return (
@@ -19,7 +19,7 @@ export function VirtualListExample() {
 }
 ```
 
-## Public VirtualList properties in 2.3.3
+## Public VirtualList properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -31,9 +31,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check VirtualList locally
 
-Storybook IDs: `focus-virtuallist--default`, `focus-virtuallist--alternative`.
+Storybook IDs: `kijun-virtuallist--default`, `kijun-virtuallist--alternative`.
 
 ```sh
-npx --no-install dsh-focus show VirtualList --json
-npx --no-install dsh-focus show focus-virtuallist--default --json
+npx --no-install kijun show VirtualList --json
+npx --no-install kijun show kijun-virtuallist--default --json
 ```

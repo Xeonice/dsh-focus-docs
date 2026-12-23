@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Grid
+# Kijun 3.0.0 / Grid
 
-Use `Grid` from `@dsh/focus` with React 19. Arrange related content in responsive columns.
+Use `Grid` from `@douglas-agent/kijun` with React 19. Arrange related content in responsive columns.
 
 ## Grid example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Grid } from '@dsh/focus'
+import { Grid } from '@douglas-agent/kijun'
 
 export function GridExample() {
   return (
@@ -19,7 +19,7 @@ export function GridExample() {
 }
 ```
 
-## Public Grid properties in 2.3.3
+## Public Grid properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -30,9 +30,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Grid locally
 
-Storybook IDs: `focus-grid--default`, `focus-grid--alternative`.
+Storybook IDs: `kijun-grid--default`, `kijun-grid--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Grid --json
-npx --no-install dsh-focus show focus-grid--default --json
+npx --no-install kijun show Grid --json
+npx --no-install kijun show kijun-grid--default --json
 ```

@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Breadcrumb
+# Kijun 3.0.0 / Breadcrumb
 
-Use `Breadcrumb` from `@dsh/focus` with React 19. Show the hierarchy leading to the current page.
+Use `Breadcrumb` from `@douglas-agent/kijun` with React 19. Show the hierarchy leading to the current page.
 
 ## Breadcrumb example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Breadcrumb } from '@dsh/focus'
+import { Breadcrumb } from '@douglas-agent/kijun'
 
 export function BreadcrumbExample() {
   return <Breadcrumb items={[{ label: '首页', href: '/' }, { label: '项目' }]} />
 }
 ```
 
-## Public Breadcrumb properties in 2.3.3
+## Public Breadcrumb properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -23,9 +23,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Breadcrumb locally
 
-Storybook IDs: `focus-breadcrumb--default`, `focus-breadcrumb--alternative`.
+Storybook IDs: `kijun-breadcrumb--default`, `kijun-breadcrumb--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Breadcrumb --json
-npx --no-install dsh-focus show focus-breadcrumb--default --json
+npx --no-install kijun show Breadcrumb --json
+npx --no-install kijun show kijun-breadcrumb--default --json
 ```

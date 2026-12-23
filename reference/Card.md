@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Card
+# Kijun 3.0.0 / Card
 
-Use `Card` from `@dsh/focus` with React 19. Group related information in one surface.
+Use `Card` from `@douglas-agent/kijun` with React 19. Group related information in one surface.
 
 ## Card example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Card } from '@dsh/focus'
+import { Card } from '@douglas-agent/kijun'
 
 export function CardExample() {
   return <Card>当前范围的摘要</Card>
 }
 ```
 
-## Public Card properties in 2.3.3
+## Public Card properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -28,9 +28,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Card locally
 
-Storybook IDs: `focus-card--default`, `focus-card--alternative`.
+Storybook IDs: `kijun-card--default`, `kijun-card--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Card --json
-npx --no-install dsh-focus show focus-card--default --json
+npx --no-install kijun show Card --json
+npx --no-install kijun show kijun-card--default --json
 ```

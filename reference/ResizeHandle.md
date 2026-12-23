@@ -1,14 +1,14 @@
-# dsh Focus 2.3.3 / ResizeHandle
+# Kijun 3.0.0 / ResizeHandle
 
-Use `ResizeHandle` from `@dsh/focus` with React 19. Resize a pane within bounds with a reset value.
+Use `ResizeHandle` from `@douglas-agent/kijun` with React 19. Resize a pane within bounds with a reset value.
 
 ## ResizeHandle example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
 import { useState } from 'react'
-import { ResizeHandle } from '@dsh/focus'
+import { ResizeHandle } from '@douglas-agent/kijun'
 
 export function ResizeHandleExample() {
   const [value, setValue] = useState(240)
@@ -28,7 +28,7 @@ export function ResizeHandleExample() {
 }
 ```
 
-## Public ResizeHandle properties in 2.3.3
+## Public ResizeHandle properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -45,9 +45,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check ResizeHandle locally
 
-Storybook IDs: `focus-resizehandle--default`, `focus-resizehandle--bounds`.
+Storybook IDs: `kijun-resizehandle--default`, `kijun-resizehandle--bounds`.
 
 ```sh
-npx --no-install dsh-focus show ResizeHandle --json
-npx --no-install dsh-focus show focus-resizehandle--default --json
+npx --no-install kijun show ResizeHandle --json
+npx --no-install kijun show kijun-resizehandle--default --json
 ```

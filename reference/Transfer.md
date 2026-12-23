@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Transfer
+# Kijun 3.0.0 / Transfer
 
-Use `Transfer` from `@dsh/focus` with React 19. Move selected entries between two collections.
+Use `Transfer` from `@douglas-agent/kijun` with React 19. Move selected entries between two collections.
 
 ## Transfer example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Transfer } from '@dsh/focus'
+import { Transfer } from '@douglas-agent/kijun'
 
 export function TransferExample() {
   return (
@@ -22,7 +22,7 @@ export function TransferExample() {
 }
 ```
 
-## Public Transfer properties in 2.3.3
+## Public Transfer properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -35,9 +35,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Transfer locally
 
-Storybook IDs: `focus-transfer--default`, `focus-transfer--alternative`.
+Storybook IDs: `kijun-transfer--default`, `kijun-transfer--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Transfer --json
-npx --no-install dsh-focus show focus-transfer--default --json
+npx --no-install kijun show Transfer --json
+npx --no-install kijun show kijun-transfer--default --json
 ```

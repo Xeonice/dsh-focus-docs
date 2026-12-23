@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Icon
+# Kijun 3.0.0 / Icon
 
-Use `Icon` from `@dsh/focus` with React 19. Choose a named icon from the public icon set.
+Use `Icon` from `@douglas-agent/kijun` with React 19. Choose a named icon from the public icon set.
 
 ## Icon example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Icon } from '@dsh/focus'
+import { Icon } from '@douglas-agent/kijun'
 
 export function IconExample() {
   return <Icon name="Check" />
 }
 ```
 
-## Public Icon properties in 2.3.3
+## Public Icon properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -25,9 +25,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Icon locally
 
-Storybook IDs: `focus-icon--default`, `focus-icon--alternative`.
+Storybook IDs: `kijun-icon--default`, `kijun-icon--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Icon --json
-npx --no-install dsh-focus show focus-icon--default --json
+npx --no-install kijun show Icon --json
+npx --no-install kijun show kijun-icon--default --json
 ```

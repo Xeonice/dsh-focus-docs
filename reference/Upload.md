@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Upload
+# Kijun 3.0.0 / Upload
 
-Use `Upload` from `@dsh/focus` with React 19. Select files for an application-managed upload.
+Use `Upload` from `@douglas-agent/kijun` with React 19. Select files for an application-managed upload.
 
 ## Upload example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Upload } from '@dsh/focus'
+import { Upload } from '@douglas-agent/kijun'
 
 export function UploadExample() {
   return <Upload label="选择附件" />
 }
 ```
 
-## Public Upload properties in 2.3.3
+## Public Upload properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -28,9 +28,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Upload locally
 
-Storybook IDs: `focus-upload--default`, `focus-upload--alternative`.
+Storybook IDs: `kijun-upload--default`, `kijun-upload--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Upload --json
-npx --no-install dsh-focus show focus-upload--default --json
+npx --no-install kijun show Upload --json
+npx --no-install kijun show kijun-upload--default --json
 ```

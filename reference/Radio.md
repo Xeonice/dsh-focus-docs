@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Radio
+# Kijun 3.0.0 / Radio
 
-Use `Radio` from `@dsh/focus` with React 19. Choose one item from a visible option group.
+Use `Radio` from `@douglas-agent/kijun` with React 19. Choose one item from a visible option group.
 
 ## Radio example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Radio } from '@dsh/focus'
+import { Radio } from '@douglas-agent/kijun'
 
 export function RadioExample() {
   return (
@@ -22,7 +22,7 @@ export function RadioExample() {
 }
 ```
 
-## Public Radio properties in 2.3.3
+## Public Radio properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -38,9 +38,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Radio locally
 
-Storybook IDs: `focus-radio--default`, `focus-radio--alternative`.
+Storybook IDs: `kijun-radio--default`, `kijun-radio--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Radio --json
-npx --no-install dsh-focus show focus-radio--default --json
+npx --no-install kijun show Radio --json
+npx --no-install kijun show kijun-radio--default --json
 ```

@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Popconfirm
+# Kijun 3.0.0 / Popconfirm
 
-Use `Popconfirm` from `@dsh/focus` with React 19. Ask for a quick confirmation near a low-risk action.
+Use `Popconfirm` from `@douglas-agent/kijun` with React 19. Ask for a quick confirmation near a low-risk action.
 
 ## Popconfirm example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Popconfirm } from '@dsh/focus'
+import { Popconfirm } from '@douglas-agent/kijun'
 
 export function PopconfirmExample({ act }: { act: () => void }) {
   return (
@@ -21,7 +21,7 @@ export function PopconfirmExample({ act }: { act: () => void }) {
 }
 ```
 
-## Public Popconfirm properties in 2.3.3
+## Public Popconfirm properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -33,9 +33,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Popconfirm locally
 
-Storybook IDs: `focus-popconfirm--default`, `focus-popconfirm--alternative`.
+Storybook IDs: `kijun-popconfirm--default`, `kijun-popconfirm--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Popconfirm --json
-npx --no-install dsh-focus show focus-popconfirm--default --json
+npx --no-install kijun show Popconfirm --json
+npx --no-install kijun show kijun-popconfirm--default --json
 ```

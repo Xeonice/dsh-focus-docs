@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Progress
+# Kijun 3.0.0 / Progress
 
-Use `Progress` from `@dsh/focus` with React 19. Show a known completion value.
+Use `Progress` from `@douglas-agent/kijun` with React 19. Show a known completion value.
 
 ## Progress example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Progress } from '@dsh/focus'
+import { Progress } from '@douglas-agent/kijun'
 
 export function ProgressExample() {
   return <Progress label="已完成" value={64} />
 }
 ```
 
-## Public Progress properties in 2.3.3
+## Public Progress properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -25,9 +25,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Progress locally
 
-Storybook IDs: `focus-progress--default`, `focus-progress--alternative`.
+Storybook IDs: `kijun-progress--default`, `kijun-progress--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Progress --json
-npx --no-install dsh-focus show focus-progress--default --json
+npx --no-install kijun show Progress --json
+npx --no-install kijun show kijun-progress--default --json
 ```

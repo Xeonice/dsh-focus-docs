@@ -1,14 +1,14 @@
-# dsh Focus 2.3.3 / Tabs
+# Kijun 3.0.0 / Tabs
 
-Use `Tabs` from `@dsh/focus` with React 19. Switch related views of the same entity without losing context.
+Use `Tabs` from `@douglas-agent/kijun` with React 19. Switch related views of the same entity without losing context.
 
 ## Tabs example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
 import { useState } from 'react'
-import { Tabs } from '@dsh/focus'
+import { Tabs } from '@douglas-agent/kijun'
 
 export function TabsExample() {
   const [value, setValue] = useState('summary')
@@ -26,7 +26,7 @@ export function TabsExample() {
 }
 ```
 
-## Public Tabs properties in 2.3.3
+## Public Tabs properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -38,9 +38,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Tabs locally
 
-Storybook IDs: `focus-tabs--default`, `focus-tabs--skip-disabled`.
+Storybook IDs: `kijun-tabs--default`, `kijun-tabs--skip-disabled`.
 
 ```sh
-npx --no-install dsh-focus show Tabs --json
-npx --no-install dsh-focus show focus-tabs--default --json
+npx --no-install kijun show Tabs --json
+npx --no-install kijun show kijun-tabs--default --json
 ```

@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Result
+# Kijun 3.0.0 / Result
 
-Use `Result` from `@dsh/focus` with React 19. Summarize the outcome of a completed process.
+Use `Result` from `@douglas-agent/kijun` with React 19. Summarize the outcome of a completed process.
 
 ## Result example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Result } from '@dsh/focus'
+import { Result } from '@douglas-agent/kijun'
 
 export function ResultExample() {
   return <Result title="已提交审核" />
 }
 ```
 
-## Public Result properties in 2.3.3
+## Public Result properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -25,9 +25,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Result locally
 
-Storybook IDs: `focus-result--default`, `focus-result--alternative`.
+Storybook IDs: `kijun-result--default`, `kijun-result--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Result --json
-npx --no-install dsh-focus show focus-result--default --json
+npx --no-install kijun show Result --json
+npx --no-install kijun show kijun-result--default --json
 ```

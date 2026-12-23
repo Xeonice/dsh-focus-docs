@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Layout
+# Kijun 3.0.0 / Layout
 
-Use `Layout` from `@dsh/focus` with React 19. Arrange content within an application shell.
+Use `Layout` from `@douglas-agent/kijun` with React 19. Arrange content within an application shell.
 
 ## Layout example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Layout } from '@dsh/focus'
+import { Layout } from '@douglas-agent/kijun'
 
 export function LayoutExample() {
   return <Layout>页面内容</Layout>
 }
 ```
 
-## Public Layout properties in 2.3.3
+## Public Layout properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -26,9 +26,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Layout locally
 
-Storybook IDs: `focus-layout--default`, `focus-layout--alternative`.
+Storybook IDs: `kijun-layout--default`, `kijun-layout--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Layout --json
-npx --no-install dsh-focus show focus-layout--default --json
+npx --no-install kijun show Layout --json
+npx --no-install kijun show kijun-layout--default --json
 ```

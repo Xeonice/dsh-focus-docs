@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Anchor
+# Kijun 3.0.0 / Anchor
 
-Use `Anchor` from `@dsh/focus` with React 19. Navigate between sections of long content.
+Use `Anchor` from `@douglas-agent/kijun` with React 19. Navigate between sections of long content.
 
 ## Anchor example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Anchor } from '@dsh/focus'
+import { Anchor } from '@douglas-agent/kijun'
 
 export function AnchorExample() {
   return (
@@ -22,7 +22,7 @@ export function AnchorExample() {
 }
 ```
 
-## Public Anchor properties in 2.3.3
+## Public Anchor properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -35,9 +35,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Anchor locally
 
-Storybook IDs: `focus-anchor--default`, `focus-anchor--alternative`.
+Storybook IDs: `kijun-anchor--default`, `kijun-anchor--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Anchor --json
-npx --no-install dsh-focus show focus-anchor--default --json
+npx --no-install kijun show Anchor --json
+npx --no-install kijun show kijun-anchor--default --json
 ```

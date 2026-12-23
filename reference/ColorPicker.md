@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / ColorPicker
+# Kijun 3.0.0 / ColorPicker
 
-Use `ColorPicker` from `@dsh/focus` with React 19. Collect a user-selected color value as data.
+Use `ColorPicker` from `@douglas-agent/kijun` with React 19. Collect a user-selected color value as data.
 
 ## ColorPicker example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { ColorPicker } from '@dsh/focus'
+import { ColorPicker } from '@douglas-agent/kijun'
 
 export function ColorPickerExample() {
   return <ColorPicker label="图表颜色" />
 }
 ```
 
-## Public ColorPicker properties in 2.3.3
+## Public ColorPicker properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -27,9 +27,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check ColorPicker locally
 
-Storybook IDs: `focus-colorpicker--default`, `focus-colorpicker--alternative`.
+Storybook IDs: `kijun-colorpicker--default`, `kijun-colorpicker--alternative`.
 
 ```sh
-npx --no-install dsh-focus show ColorPicker --json
-npx --no-install dsh-focus show focus-colorpicker--default --json
+npx --no-install kijun show ColorPicker --json
+npx --no-install kijun show kijun-colorpicker--default --json
 ```

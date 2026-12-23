@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / SelectField
+# Kijun 3.0.0 / SelectField
 
-Use `SelectField` from `@dsh/focus` with React 19. Pick one value from a fixed set using native option children.
+Use `SelectField` from `@douglas-agent/kijun` with React 19. Pick one value from a fixed set using native option children.
 
 ## SelectField example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { SelectField } from '@dsh/focus'
+import { SelectField } from '@douglas-agent/kijun'
 
 export function SelectFieldExample() {
   return (
@@ -19,7 +19,7 @@ export function SelectFieldExample() {
 }
 ```
 
-## Public SelectField properties in 2.3.3
+## Public SelectField properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -38,9 +38,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check SelectField locally
 
-Storybook IDs: `focus-selectfield--default`, `focus-selectfield--invalid`, `focus-selectfield--disabled`.
+Storybook IDs: `kijun-selectfield--default`, `kijun-selectfield--invalid`, `kijun-selectfield--disabled`.
 
 ```sh
-npx --no-install dsh-focus show SelectField --json
-npx --no-install dsh-focus show focus-selectfield--default --json
+npx --no-install kijun show SelectField --json
+npx --no-install kijun show kijun-selectfield--default --json
 ```

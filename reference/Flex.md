@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Flex
+# Kijun 3.0.0 / Flex
 
-Use `Flex` from `@dsh/focus` with React 19. Align a group of controls on a single axis.
+Use `Flex` from `@douglas-agent/kijun` with React 19. Align a group of controls on a single axis.
 
 ## Flex example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Flex } from '@dsh/focus'
+import { Flex } from '@douglas-agent/kijun'
 
 export function FlexExample() {
   return (
@@ -19,7 +19,7 @@ export function FlexExample() {
 }
 ```
 
-## Public Flex properties in 2.3.3
+## Public Flex properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -33,9 +33,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Flex locally
 
-Storybook IDs: `focus-flex--default`, `focus-flex--alternative`.
+Storybook IDs: `kijun-flex--default`, `kijun-flex--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Flex --json
-npx --no-install dsh-focus show focus-flex--default --json
+npx --no-install kijun show Flex --json
+npx --no-install kijun show kijun-flex--default --json
 ```

@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Status
+# Kijun 3.0.0 / Status
 
-Use `Status` from `@dsh/focus` with React 19. Pair a short status label with a visual indicator.
+Use `Status` from `@douglas-agent/kijun` with React 19. Pair a short status label with a visual indicator.
 
 ## Status example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Status } from '@dsh/focus'
+import { Status } from '@douglas-agent/kijun'
 
 export function StatusExample() {
   return <Status label="已完成" tone="positive" />
 }
 ```
 
-## Public Status properties in 2.3.3
+## Public Status properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -25,9 +25,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Status locally
 
-Storybook IDs: `focus-status--default`, `focus-status--lifecycle`, `focus-status--resources`.
+Storybook IDs: `kijun-status--default`, `kijun-status--lifecycle`, `kijun-status--resources`.
 
 ```sh
-npx --no-install dsh-focus show Status --json
-npx --no-install dsh-focus show focus-status--default --json
+npx --no-install kijun show Status --json
+npx --no-install kijun show kijun-status--default --json
 ```

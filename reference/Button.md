@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / Button
+# Kijun 3.0.0 / Button
 
-Use `Button` from `@dsh/focus` with React 19. Trigger a primary, secondary, quiet or dangerous action. Disable duplicate submissions during loading.
+Use `Button` from `@douglas-agent/kijun` with React 19. Trigger a primary, secondary, quiet or dangerous action. Disable duplicate submissions during loading.
 
 ## Button example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Button } from '@dsh/focus'
+import { Button } from '@douglas-agent/kijun'
 
 export function SaveAction({ saving, save }: { saving: boolean; save: () => void }) {
   return (
@@ -18,7 +18,7 @@ export function SaveAction({ saving, save }: { saving: boolean; save: () => void
 }
 ```
 
-## Public Button properties in 2.3.3
+## Public Button properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -33,9 +33,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Button locally
 
-Storybook IDs: `focus-button--default`, `focus-button--secondary`, `focus-button--quiet`, `focus-button--danger`, `focus-button--loading`, `focus-button--disabled`, `focus-button--hierarchy`.
+Storybook IDs: `kijun-button--default`, `kijun-button--secondary`, `kijun-button--quiet`, `kijun-button--danger`, `kijun-button--loading`, `kijun-button--disabled`, `kijun-button--hierarchy`.
 
 ```sh
-npx --no-install dsh-focus show Button --json
-npx --no-install dsh-focus show focus-button--default --json
+npx --no-install kijun show Button --json
+npx --no-install kijun show kijun-button--default --json
 ```

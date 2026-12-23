@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Link
+# Kijun 3.0.0 / Link
 
-Use `Link` from `@dsh/focus` with React 19. Navigate to a URL while preserving native link behavior.
+Use `Link` from `@douglas-agent/kijun` with React 19. Navigate to a URL while preserving native link behavior.
 
 ## Link example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Link } from '@dsh/focus'
+import { Link } from '@douglas-agent/kijun'
 
 export function LinkExample() {
   return <Link href="#history">查看记录</Link>
 }
 ```
 
-## Public Link properties in 2.3.3
+## Public Link properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -26,9 +26,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Link locally
 
-Storybook IDs: `focus-link--default`, `focus-link--primary`.
+Storybook IDs: `kijun-link--default`, `kijun-link--primary`.
 
 ```sh
-npx --no-install dsh-focus show Link --json
-npx --no-install dsh-focus show focus-link--default --json
+npx --no-install kijun show Link --json
+npx --no-install kijun show kijun-link--default --json
 ```

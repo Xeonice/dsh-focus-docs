@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / AutoComplete
+# Kijun 3.0.0 / AutoComplete
 
-Use `AutoComplete` from `@dsh/focus` with React 19. Suggest known values while the user types.
+Use `AutoComplete` from `@douglas-agent/kijun` with React 19. Suggest known values while the user types.
 
 ## AutoComplete example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { AutoComplete } from '@dsh/focus'
+import { AutoComplete } from '@douglas-agent/kijun'
 
 export function AutoCompleteExample() {
   return (
@@ -22,7 +22,7 @@ export function AutoCompleteExample() {
 }
 ```
 
-## Public AutoComplete properties in 2.3.3
+## Public AutoComplete properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -37,9 +37,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check AutoComplete locally
 
-Storybook IDs: `focus-autocomplete--default`, `focus-autocomplete--alternative`.
+Storybook IDs: `kijun-autocomplete--default`, `kijun-autocomplete--alternative`.
 
 ```sh
-npx --no-install dsh-focus show AutoComplete --json
-npx --no-install dsh-focus show focus-autocomplete--default --json
+npx --no-install kijun show AutoComplete --json
+npx --no-install kijun show kijun-autocomplete--default --json
 ```

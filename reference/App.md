@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / App
+# Kijun 3.0.0 / App
 
-Use `App` from `@dsh/focus` with React 19. Provide application-scoped feedback surfaces.
+Use `App` from `@douglas-agent/kijun` with React 19. Provide application-scoped feedback surfaces.
 
 ## App example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { App } from '@dsh/focus'
+import { App } from '@douglas-agent/kijun'
 
 export function AppExample() {
   return <App>工作区</App>
 }
 ```
 
-## Public App properties in 2.3.3
+## Public App properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -23,9 +23,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check App locally
 
-Storybook IDs: `focus-app--default`, `focus-app--alternative`.
+Storybook IDs: `kijun-app--default`, `kijun-app--alternative`.
 
 ```sh
-npx --no-install dsh-focus show App --json
-npx --no-install dsh-focus show focus-app--default --json
+npx --no-install kijun show App --json
+npx --no-install kijun show kijun-app--default --json
 ```

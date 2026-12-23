@@ -1,13 +1,13 @@
-# dsh Focus 2.3.3 / CodeDiff
+# Kijun 3.0.0 / CodeDiff
 
-Use `CodeDiff` from `@dsh/focus` with React 19. Review line changes before approval or during audit.
+Use `CodeDiff` from `@douglas-agent/kijun` with React 19. Review line changes before approval or during audit.
 
 ## CodeDiff example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { CodeDiff } from '@dsh/focus'
+import { CodeDiff } from '@douglas-agent/kijun'
 
 export function CodeDiffExample() {
   return (
@@ -22,7 +22,7 @@ export function CodeDiffExample() {
 }
 ```
 
-## Public CodeDiff properties in 2.3.3
+## Public CodeDiff properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -33,9 +33,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check CodeDiff locally
 
-Storybook IDs: `focus-codediff--default`, `focus-codediff--long-line`, `focus-codediff--literal`.
+Storybook IDs: `kijun-codediff--default`, `kijun-codediff--long-line`, `kijun-codediff--literal`.
 
 ```sh
-npx --no-install dsh-focus show CodeDiff --json
-npx --no-install dsh-focus show focus-codediff--default --json
+npx --no-install kijun show CodeDiff --json
+npx --no-install kijun show kijun-codediff--default --json
 ```

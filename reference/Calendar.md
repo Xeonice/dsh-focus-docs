@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Calendar
+# Kijun 3.0.0 / Calendar
 
-Use `Calendar` from `@dsh/focus` with React 19. Browse dates in a calendar view.
+Use `Calendar` from `@douglas-agent/kijun` with React 19. Browse dates in a calendar view.
 
 ## Calendar example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Calendar } from '@dsh/focus'
+import { Calendar } from '@douglas-agent/kijun'
 
 export function CalendarExample() {
   return <Calendar label="选择日期" />
 }
 ```
 
-## Public Calendar properties in 2.3.3
+## Public Calendar properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -26,9 +26,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Calendar locally
 
-Storybook IDs: `focus-calendar--default`, `focus-calendar--alternative`.
+Storybook IDs: `kijun-calendar--default`, `kijun-calendar--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Calendar --json
-npx --no-install dsh-focus show focus-calendar--default --json
+npx --no-install kijun show Calendar --json
+npx --no-install kijun show kijun-calendar--default --json
 ```

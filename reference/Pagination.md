@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Pagination
+# Kijun 3.0.0 / Pagination
 
-Use `Pagination` from `@dsh/focus` with React 19. Move through pages of items.
+Use `Pagination` from `@douglas-agent/kijun` with React 19. Move through pages of items.
 
 ## Pagination example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Pagination } from '@dsh/focus'
+import { Pagination } from '@douglas-agent/kijun'
 
 export function PaginationExample() {
   return <Pagination total={48} />
 }
 ```
 
-## Public Pagination properties in 2.3.3
+## Public Pagination properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -27,9 +27,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Pagination locally
 
-Storybook IDs: `focus-pagination--default`, `focus-pagination--alternative`.
+Storybook IDs: `kijun-pagination--default`, `kijun-pagination--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Pagination --json
-npx --no-install dsh-focus show focus-pagination--default --json
+npx --no-install kijun show Pagination --json
+npx --no-install kijun show kijun-pagination--default --json
 ```

@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / DatePicker
+# Kijun 3.0.0 / DatePicker
 
-Use `DatePicker` from `@dsh/focus` with React 19. Select a date.
+Use `DatePicker` from `@douglas-agent/kijun` with React 19. Select a date.
 
 ## DatePicker example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { DatePicker } from '@dsh/focus'
+import { DatePicker } from '@douglas-agent/kijun'
 
 export function DatePickerExample() {
   return <DatePicker label="开始日期" />
 }
 ```
 
-## Public DatePicker properties in 2.3.3
+## Public DatePicker properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -32,9 +32,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check DatePicker locally
 
-Storybook IDs: `focus-datepicker--default`, `focus-datepicker--alternative`.
+Storybook IDs: `kijun-datepicker--default`, `kijun-datepicker--alternative`.
 
 ```sh
-npx --no-install dsh-focus show DatePicker --json
-npx --no-install dsh-focus show focus-datepicker--default --json
+npx --no-install kijun show DatePicker --json
+npx --no-install kijun show kijun-datepicker--default --json
 ```

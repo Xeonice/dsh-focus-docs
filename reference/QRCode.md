@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / QRCode
+# Kijun 3.0.0 / QRCode
 
-Use `QRCode` from `@dsh/focus` with React 19. Encode a value as a labelled QR code.
+Use `QRCode` from `@douglas-agent/kijun` with React 19. Encode a value as a labelled QR code.
 
 ## QRCode example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { QRCode } from '@dsh/focus'
+import { QRCode } from '@douglas-agent/kijun'
 
 export function QRCodeExample() {
   return <QRCode label="示例编号" value="example-1" />
 }
 ```
 
-## Public QRCode properties in 2.3.3
+## Public QRCode properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -25,9 +25,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check QRCode locally
 
-Storybook IDs: `focus-qrcode--default`, `focus-qrcode--alternative`.
+Storybook IDs: `kijun-qrcode--default`, `kijun-qrcode--alternative`.
 
 ```sh
-npx --no-install dsh-focus show QRCode --json
-npx --no-install dsh-focus show focus-qrcode--default --json
+npx --no-install kijun show QRCode --json
+npx --no-install kijun show kijun-qrcode--default --json
 ```

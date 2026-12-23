@@ -1,14 +1,14 @@
-# dsh Focus 2.3.3 / Queue
+# Kijun 3.0.0 / Queue
 
-Use `Queue` from `@dsh/focus` with React 19. Select a task or resource with the keyboard while keeping the list in view.
+Use `Queue` from `@douglas-agent/kijun` with React 19. Select a task or resource with the keyboard while keeping the list in view.
 
 ## Queue example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
 import { useId, useState } from 'react'
-import { Queue, SplitView } from '@dsh/focus'
+import { Queue, SplitView } from '@douglas-agent/kijun'
 
 const rows = [
   { id: 'a', title: '校对名称', subtitle: '示例一', status: '待处理' },
@@ -39,7 +39,7 @@ export function InspectQueue() {
 }
 ```
 
-## Public Queue properties in 2.3.3
+## Public Queue properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -55,9 +55,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Queue locally
 
-Storybook IDs: `focus-queue--default`, `focus-queue--keyboard`, `focus-queue--long-name`, `focus-queue--grouped`.
+Storybook IDs: `kijun-queue--default`, `kijun-queue--keyboard`, `kijun-queue--long-name`, `kijun-queue--grouped`.
 
 ```sh
-npx --no-install dsh-focus show Queue --json
-npx --no-install dsh-focus show focus-queue--default --json
+npx --no-install kijun show Queue --json
+npx --no-install kijun show kijun-queue--default --json
 ```

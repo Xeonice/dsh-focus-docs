@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / TextArea
+# Kijun 3.0.0 / TextArea
 
-Use `TextArea` from `@dsh/focus` with React 19. Enter a multiline request, reason or explanation.
+Use `TextArea` from `@douglas-agent/kijun` with React 19. Enter a multiline request, reason or explanation.
 
 ## TextArea example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { TextArea } from '@dsh/focus'
+import { TextArea } from '@douglas-agent/kijun'
 
 export function TextAreaExample() {
   return <TextArea label="原因" required />
 }
 ```
 
-## Public TextArea properties in 2.3.3
+## Public TextArea properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -34,9 +34,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check TextArea locally
 
-Storybook IDs: `focus-textarea--default`, `focus-textarea--error`.
+Storybook IDs: `kijun-textarea--default`, `kijun-textarea--error`.
 
 ```sh
-npx --no-install dsh-focus show TextArea --json
-npx --no-install dsh-focus show focus-textarea--default --json
+npx --no-install kijun show TextArea --json
+npx --no-install kijun show kijun-textarea--default --json
 ```

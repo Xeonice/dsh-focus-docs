@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / FloatButton
+# Kijun 3.0.0 / FloatButton
 
-Use `FloatButton` from `@dsh/focus` with React 19. Keep a frequently used action accessible on a long page.
+Use `FloatButton` from `@douglas-agent/kijun` with React 19. Keep a frequently used action accessible on a long page.
 
 ## FloatButton example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { FloatButton } from '@dsh/focus'
+import { FloatButton } from '@douglas-agent/kijun'
 
 export function FloatButtonExample() {
   return <FloatButton label="返回顶部" onClick={() => window.scrollTo({ top: 0 })} />
 }
 ```
 
-## Public FloatButton properties in 2.3.3
+## Public FloatButton properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -26,9 +26,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check FloatButton locally
 
-Storybook IDs: `focus-floatbutton--default`, `focus-floatbutton--alternative`.
+Storybook IDs: `kijun-floatbutton--default`, `kijun-floatbutton--alternative`.
 
 ```sh
-npx --no-install dsh-focus show FloatButton --json
-npx --no-install dsh-focus show focus-floatbutton--default --json
+npx --no-install kijun show FloatButton --json
+npx --no-install kijun show kijun-floatbutton--default --json
 ```

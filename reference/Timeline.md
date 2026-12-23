@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Timeline
+# Kijun 3.0.0 / Timeline
 
-Use `Timeline` from `@dsh/focus` with React 19. Review an ordered sequence of events.
+Use `Timeline` from `@douglas-agent/kijun` with React 19. Review an ordered sequence of events.
 
 ## Timeline example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Timeline } from '@dsh/focus'
+import { Timeline } from '@douglas-agent/kijun'
 
 export function TimelineExample() {
   return <Timeline items={[{ title: '创建草稿' }, { title: '提交审核' }]} />
 }
 ```
 
-## Public Timeline properties in 2.3.3
+## Public Timeline properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -24,9 +24,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Timeline locally
 
-Storybook IDs: `focus-timeline--default`, `focus-timeline--alternative`, `focus-timeline--events`.
+Storybook IDs: `kijun-timeline--default`, `kijun-timeline--alternative`, `kijun-timeline--events`.
 
 ```sh
-npx --no-install dsh-focus show Timeline --json
-npx --no-install dsh-focus show focus-timeline--default --json
+npx --no-install kijun show Timeline --json
+npx --no-install kijun show kijun-timeline--default --json
 ```

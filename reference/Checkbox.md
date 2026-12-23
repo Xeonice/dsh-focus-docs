@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Checkbox
+# Kijun 3.0.0 / Checkbox
 
-Use `Checkbox` from `@dsh/focus` with React 19. Select independent options and summarize a partial selection.
+Use `Checkbox` from `@douglas-agent/kijun` with React 19. Select independent options and summarize a partial selection.
 
 ## Checkbox example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Checkbox } from '@dsh/focus'
+import { Checkbox } from '@douglas-agent/kijun'
 
 export function CheckboxExample() {
   return <Checkbox label="只看待处理" />
 }
 ```
 
-## Public Checkbox properties in 2.3.3
+## Public Checkbox properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -27,9 +27,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Checkbox locally
 
-Storybook IDs: `focus-checkbox--default`, `focus-checkbox--mixed`, `focus-checkbox--disabled`.
+Storybook IDs: `kijun-checkbox--default`, `kijun-checkbox--mixed`, `kijun-checkbox--disabled`.
 
 ```sh
-npx --no-install dsh-focus show Checkbox --json
-npx --no-install dsh-focus show focus-checkbox--default --json
+npx --no-install kijun show Checkbox --json
+npx --no-install kijun show kijun-checkbox--default --json
 ```

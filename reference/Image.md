@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Image
+# Kijun 3.0.0 / Image
 
-Use `Image` from `@dsh/focus` with React 19. Render an image with alternative text.
+Use `Image` from `@douglas-agent/kijun` with React 19. Render an image with alternative text.
 
 ## Image example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Image } from '@dsh/focus'
+import { Image } from '@douglas-agent/kijun'
 
 export function ImageExample() {
   return <Image src="/diagram.svg" alt="从待审核到已完成的流程图" />
 }
 ```
 
-## Public Image properties in 2.3.3
+## Public Image properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -26,9 +26,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Image locally
 
-Storybook IDs: `focus-image--default`, `focus-image--alternative`.
+Storybook IDs: `kijun-image--default`, `kijun-image--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Image --json
-npx --no-install dsh-focus show focus-image--default --json
+npx --no-install kijun show Image --json
+npx --no-install kijun show kijun-image--default --json
 ```

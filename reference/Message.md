@@ -1,20 +1,20 @@
-# dsh Focus 2.3.3 / Message
+# Kijun 3.0.0 / Message
 
-Use `Message` from `@dsh/focus` with React 19. Give immediate feedback about a short action.
+Use `Message` from `@douglas-agent/kijun` with React 19. Give immediate feedback about a short action.
 
 ## Message example
 
-Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+Load `@douglas-agent/kijun/kijun.css` once at the app entry. This example uses sample content.
 
 ```tsx
-import { Message } from '@dsh/focus'
+import { Message } from '@douglas-agent/kijun'
 
 export function MessageExample() {
   return <Message>已复制</Message>
 }
 ```
 
-## Public Message properties in 2.3.3
+## Public Message properties in 3.0.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -25,9 +25,9 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Message locally
 
-Storybook IDs: `focus-message--default`, `focus-message--alternative`.
+Storybook IDs: `kijun-message--default`, `kijun-message--alternative`.
 
 ```sh
-npx --no-install dsh-focus show Message --json
-npx --no-install dsh-focus show focus-message--default --json
+npx --no-install kijun show Message --json
+npx --no-install kijun show kijun-message--default --json
 ```
