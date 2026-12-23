@@ -1,0 +1,46 @@
+# dsh Focus 2.3.0 / SelectField
+
+Use `SelectField` from `@dsh/focus` with React 19. Pick one value from a fixed set using native option children.
+
+## SelectField example
+
+Load `@dsh/focus/focus.css` once at the app entry. This example uses sample content.
+
+```tsx
+import { SelectField } from '@dsh/focus'
+
+export function SelectFieldExample() {
+  return (
+    <SelectField label="范围">
+      <option value="all">全部</option>
+      <option value="open">待处理</option>
+    </SelectField>
+  )
+}
+```
+
+## Public SelectField properties in 2.3.0
+
+Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
+
+- `children` (optional) accepts `ReactNode`.
+- `aria-describedby` (optional) accepts `string`.
+- `defaultValue` (optional) accepts `string | number | readonly string[] | undefined`.
+- `id` (optional) accepts `string`.
+- `disabled` (optional) accepts `boolean`.
+- `required` (optional) accepts `boolean`.
+- `value` (optional) accepts `string | number | readonly string[] | undefined`.
+- `onChange` (optional) accepts `ChangeEventHandler<HTMLSelectElement, HTMLSelectElement>`.
+- `label` (required) accepts `string`.
+- `hint` (optional) accepts `ReactNode`.
+- `error` (optional) accepts `string`.
+- `ref` (optional) accepts `Ref<HTMLSelectElement> | undefined`.
+
+## Check SelectField locally
+
+Storybook IDs: `focus-selectfield--default`, `focus-selectfield--invalid`, `focus-selectfield--disabled`.
+
+```sh
+npx --no-install dsh-focus show SelectField --json
+npx --no-install dsh-focus show focus-selectfield--default --json
+```
