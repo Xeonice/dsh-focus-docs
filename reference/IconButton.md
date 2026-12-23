@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / IconButton
+# dsh Focus 2.3.1 / IconButton
 
 Use `IconButton` from `@dsh/focus` with React 19. Give an icon-only action a name that screen readers can announce.
 
@@ -18,7 +18,7 @@ export function IconButtonExample({ act }: { act: () => void }) {
 }
 ```
 
-## Public IconButton properties in 2.3.0
+## Public IconButton properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

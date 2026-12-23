@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / EmptyState
+# dsh Focus 2.3.1 / EmptyState
 
 Use `EmptyState` from `@dsh/focus` with React 19. Explain why a view is empty and offer a useful next step.
 
@@ -14,7 +14,7 @@ export function EmptyStateExample() {
 }
 ```
 
-## Public EmptyState properties in 2.3.0
+## Public EmptyState properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Masonry
+# dsh Focus 2.3.1 / Masonry
 
 Use `Masonry` from `@dsh/focus` with React 19. Display items of uneven heights.
 
@@ -14,7 +14,7 @@ export function MasonryExample() {
 }
 ```
 
-## Public Masonry properties in 2.3.0
+## Public Masonry properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

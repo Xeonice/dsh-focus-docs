@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Field
+# dsh Focus 2.3.1 / Field
 
 Use `Field` from `@dsh/focus` with React 19. Enter a single line of text with a visible label.
 
@@ -14,7 +14,7 @@ export function FieldExample() {
 }
 ```
 
-## Public Field properties in 2.3.0
+## Public Field properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

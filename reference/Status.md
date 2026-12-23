@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Status
+# dsh Focus 2.3.1 / Status
 
 Use `Status` from `@dsh/focus` with React 19. Pair a short status label with a visual indicator.
 
@@ -14,7 +14,7 @@ export function StatusExample() {
 }
 ```
 
-## Public Status properties in 2.3.0
+## Public Status properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

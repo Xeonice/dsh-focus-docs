@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Grid
+# dsh Focus 2.3.1 / Grid
 
 Use `Grid` from `@dsh/focus` with React 19. Arrange related content in responsive columns.
 
@@ -19,7 +19,7 @@ export function GridExample() {
 }
 ```
 
-## Public Grid properties in 2.3.0
+## Public Grid properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

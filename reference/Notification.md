@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Notification
+# dsh Focus 2.3.1 / Notification
 
 Use `Notification` from `@dsh/focus` with React 19. Describe an event that may require further attention.
 
@@ -14,7 +14,7 @@ export function NotificationExample() {
 }
 ```
 
-## Public Notification properties in 2.3.0
+## Public Notification properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

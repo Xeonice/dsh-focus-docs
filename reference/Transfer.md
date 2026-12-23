@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Transfer
+# dsh Focus 2.3.1 / Transfer
 
 Use `Transfer` from `@dsh/focus` with React 19. Move selected entries between two collections.
 
@@ -22,7 +22,7 @@ export function TransferExample() {
 }
 ```
 
-## Public Transfer properties in 2.3.0
+## Public Transfer properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

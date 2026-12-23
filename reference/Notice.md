@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Notice
+# dsh Focus 2.3.1 / Notice
 
 Use `Notice` from `@dsh/focus` with React 19. Explain the impact of an event near the affected content.
 
@@ -14,7 +14,7 @@ export function NoticeExample() {
 }
 ```
 
-## Public Notice properties in 2.3.0
+## Public Notice properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

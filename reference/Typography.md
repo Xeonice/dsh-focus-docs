@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Typography
+# dsh Focus 2.3.1 / Typography
 
 Use `Typography` from `@dsh/focus` with React 19. Set the hierarchy for titles, body content and supporting text.
 
@@ -14,7 +14,7 @@ export function TypographyExample() {
 }
 ```
 
-## Public Typography properties in 2.3.0
+## Public Typography properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

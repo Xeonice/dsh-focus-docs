@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / TimePicker
+# dsh Focus 2.3.1 / TimePicker
 
 Use `TimePicker` from `@dsh/focus` with React 19. Select a time of day.
 
@@ -14,7 +14,7 @@ export function TimePickerExample() {
 }
 ```
 
-## Public TimePicker properties in 2.3.0
+## Public TimePicker properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

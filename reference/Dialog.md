@@ -1,6 +1,6 @@
-# dsh Focus 2.3.0 / Dialog
+# dsh Focus 2.3.1 / Dialog
 
-Use `Dialog` from `@dsh/focus` with React 19. Confirm a decision in a modal. Backdrop dismissal requests cancellation by default. Set dismissOnBackdrop to false to disable that path. Keep an editable reason in parent state scoped to the request and version. Clear one-time confirmation words on close.
+Use `Dialog` from `@dsh/focus` with React 19. Confirm a decision in a modal. Backdrop dismissal requests cancellation by default. Set dismissOnBackdrop to false to disable that path. The ReviewReason example preserves an editable reason when the dialog closes. Set scope to a stable key derived from the actor, project, environment, request and revision. When this identity changes, React remounts ReasonDraft and clears the text. Clear one-time confirmation words on close.
 
 ## Dialog example
 
@@ -8,27 +8,40 @@ Load `@dsh/focus/focus.css` once at the app entry. This example uses sample cont
 
 ```tsx
 import { useState } from 'react'
-import { Button, Dialog } from '@dsh/focus'
+import { Button, Dialog, TextArea } from '@dsh/focus'
 
-export function InspectRequest() {
+// Mount one editor per request revision. A changed scope starts a fresh draft.
+export function ReviewReason({ scope }: { scope: string }) {
+  return <ReasonDraft key={scope} />
+}
+
+function ReasonDraft() {
   const [open, setOpen] = useState(false)
+  const [reason, setReason] = useState('')
+  const close = () => setOpen(false)
   return (
     <>
-      <Button onClick={() => setOpen(true)}>查看申请</Button>
+      <Button onClick={() => setOpen(true)}>填写审批原因</Button>
       <Dialog
         open={open}
-        title="申请详情"
-        onClose={() => setOpen(false)}
+        title="审批原因"
+        onClose={close}
         dismissOnBackdrop={false}
+        description="关闭后保留当前请求的草稿。"
+        footer={<Button onClick={close}>返回</Button>}
       >
-        本次查看不会提交变更。
+        <TextArea
+          label="原因"
+          value={reason}
+          onChange={(event) => setReason(event.target.value)}
+        />
       </Dialog>
     </>
   )
 }
 ```
 
-## Public Dialog properties in 2.3.0
+## Public Dialog properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

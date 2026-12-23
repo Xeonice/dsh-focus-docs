@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Affix
+# dsh Focus 2.3.1 / Affix
 
 Use `Affix` from `@dsh/focus` with React 19. Keep a control visible within a scrolling section.
 
@@ -14,7 +14,7 @@ export function AffixExample() {
 }
 ```
 
-## Public Affix properties in 2.3.0
+## Public Affix properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

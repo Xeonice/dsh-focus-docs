@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / SplitView
+# dsh Focus 2.3.1 / SplitView
 
 Use `SplitView` from `@dsh/focus` with React 19. Place a selectable queue beside its detail panel. Connect the queue controls to the panel ID.
 
@@ -18,7 +18,7 @@ export function SplitViewExample() {
 }
 ```
 
-## Public SplitView properties in 2.3.0
+## Public SplitView properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / DataTable
+# dsh Focus 2.3.1 / DataTable
 
 Use `DataTable` from `@dsh/focus` with React 19. Compare structured rows with headers, a caption and stable row keys.
 
@@ -21,7 +21,7 @@ export function DataTableExample() {
 }
 ```
 
-## Public DataTable properties in 2.3.0
+## Public DataTable properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

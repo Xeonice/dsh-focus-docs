@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Timeline
+# dsh Focus 2.3.1 / Timeline
 
 Use `Timeline` from `@dsh/focus` with React 19. Review an ordered sequence of events.
 
@@ -14,7 +14,7 @@ export function TimelineExample() {
 }
 ```
 
-## Public Timeline properties in 2.3.0
+## Public Timeline properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

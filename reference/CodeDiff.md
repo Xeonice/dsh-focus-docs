@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / CodeDiff
+# dsh Focus 2.3.1 / CodeDiff
 
 Use `CodeDiff` from `@dsh/focus` with React 19. Review line changes before approval or during audit.
 
@@ -22,7 +22,7 @@ export function CodeDiffExample() {
 }
 ```
 
-## Public CodeDiff properties in 2.3.0
+## Public CodeDiff properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

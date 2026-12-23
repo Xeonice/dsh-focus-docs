@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Skeleton
+# dsh Focus 2.3.1 / Skeleton
 
 Use `Skeleton` from `@dsh/focus` with React 19. Reserve space while the initial response loads.
 
@@ -14,7 +14,7 @@ export function SkeletonExample() {
 }
 ```
 
-## Public Skeleton properties in 2.3.0
+## Public Skeleton properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

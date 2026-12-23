@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / FloatButton
+# dsh Focus 2.3.1 / FloatButton
 
 Use `FloatButton` from `@dsh/focus` with React 19. Keep a frequently used action accessible on a long page.
 
@@ -14,7 +14,7 @@ export function FloatButtonExample() {
 }
 ```
 
-## Public FloatButton properties in 2.3.0
+## Public FloatButton properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

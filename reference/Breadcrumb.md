@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Breadcrumb
+# dsh Focus 2.3.1 / Breadcrumb
 
 Use `Breadcrumb` from `@dsh/focus` with React 19. Show the hierarchy leading to the current page.
 
@@ -14,7 +14,7 @@ export function BreadcrumbExample() {
 }
 ```
 
-## Public Breadcrumb properties in 2.3.0
+## Public Breadcrumb properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

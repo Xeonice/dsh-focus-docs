@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Avatar
+# dsh Focus 2.3.1 / Avatar
 
 Use `Avatar` from `@dsh/focus` with React 19. Represent a named person or account.
 
@@ -14,7 +14,7 @@ export function AvatarExample() {
 }
 ```
 
-## Public Avatar properties in 2.3.0
+## Public Avatar properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Tag
+# dsh Focus 2.3.1 / Tag
 
 Use `Tag` from `@dsh/focus` with React 19. Show a compact category or attribute.
 
@@ -14,7 +14,7 @@ export function TagExample() {
 }
 ```
 
-## Public Tag properties in 2.3.0
+## Public Tag properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

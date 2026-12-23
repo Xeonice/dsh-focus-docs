@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Spin
+# dsh Focus 2.3.1 / Spin
 
 Use `Spin` from `@dsh/focus` with React 19. Announce ongoing work without a known completion percentage.
 
@@ -14,7 +14,7 @@ export function SpinExample() {
 }
 ```
 
-## Public Spin properties in 2.3.0
+## Public Spin properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

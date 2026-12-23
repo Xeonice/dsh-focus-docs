@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 workflow recipes for agents
+# dsh Focus 2.3.1 workflow recipes for agents
 
 Use the local version of @dsh/focus for implementation. The public docs cover shared behavior. Product-specific permissions, private rules and real transactions belong in the host application.
 

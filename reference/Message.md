@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Message
+# dsh Focus 2.3.1 / Message
 
 Use `Message` from `@dsh/focus` with React 19. Give immediate feedback about a short action.
 
@@ -14,7 +14,7 @@ export function MessageExample() {
 }
 ```
 
-## Public Message properties in 2.3.0
+## Public Message properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

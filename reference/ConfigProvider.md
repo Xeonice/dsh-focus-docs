@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / ConfigProvider
+# dsh Focus 2.3.1 / ConfigProvider
 
 Use `ConfigProvider` from `@dsh/focus` with React 19. Share interface defaults across an application or local preview.
 
@@ -18,7 +18,7 @@ export function ConfigProviderExample() {
 }
 ```
 
-## Public ConfigProvider properties in 2.3.0
+## Public ConfigProvider properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

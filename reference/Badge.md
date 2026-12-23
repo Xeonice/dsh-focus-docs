@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Badge
+# dsh Focus 2.3.1 / Badge
 
 Use `Badge` from `@dsh/focus` with React 19. Display a count with an accessible description.
 
@@ -14,7 +14,7 @@ export function BadgeExample() {
 }
 ```
 
-## Public Badge properties in 2.3.0
+## Public Badge properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

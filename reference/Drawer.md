@@ -1,4 +1,4 @@
-# dsh Focus 2.3.0 / Drawer
+# dsh Focus 2.3.1 / Drawer
 
 Use `Drawer` from `@dsh/focus` with React 19. Inspect details without losing the underlying list. Backdrop dismissal defaults to cancellation.
 
@@ -23,7 +23,7 @@ export function DrawerExample() {
 }
 ```
 
-## Public Drawer properties in 2.3.0
+## Public Drawer properties in 2.3.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
