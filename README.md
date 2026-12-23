@@ -1,4 +1,4 @@
-# dsh Focus · 2.3.1
+# dsh Focus · 2.3.2
 
 Reference for the `@dsh/focus` React 19 design system. This repository contains public documentation and a project Skill. Obtain the component package from your project maintainers.
 
@@ -17,5 +17,9 @@ npx --no-install dsh-focus check --json
 The Context7 library ID for this repository is `/xeonice/dsh-focus-docs`. If search is unavailable or out of date, check the local CLI and Storybook. Use only public component names and properties in remote queries.
 
 Send redacted reports to your project maintainer through the approved private channel. Do not open public issues containing application data.
+
+## Index updates
+
+Each release on main triggers [Sync Context7](.github/workflows/context7.yml). The job checks that the tag and published files match, then waits until a live query returns the [expected fingerprint](reference/release.md). Consumer projects do not publish this reference or receive its release credentials.
 
 Generated from the component release. Changes belong in the source design system.

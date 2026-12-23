@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Calendar
+# dsh Focus 2.3.2 / Calendar
 
 Use `Calendar` from `@dsh/focus` with React 19. Browse dates in a calendar view.
 
@@ -14,7 +14,7 @@ export function CalendarExample() {
 }
 ```
 
-## Public Calendar properties in 2.3.1
+## Public Calendar properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

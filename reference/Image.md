@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Image
+# dsh Focus 2.3.2 / Image
 
 Use `Image` from `@dsh/focus` with React 19. Render an image with alternative text.
 
@@ -14,7 +14,7 @@ export function ImageExample() {
 }
 ```
 
-## Public Image properties in 2.3.1
+## Public Image properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

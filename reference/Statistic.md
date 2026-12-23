@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Statistic
+# dsh Focus 2.3.2 / Statistic
 
 Use `Statistic` from `@dsh/focus` with React 19. Display a labelled metric.
 
@@ -14,7 +14,7 @@ export function StatisticExample() {
 }
 ```
 
-## Public Statistic properties in 2.3.1
+## Public Statistic properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

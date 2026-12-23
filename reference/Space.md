@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Space
+# dsh Focus 2.3.2 / Space
 
 Use `Space` from `@dsh/focus` with React 19. Apply consistent spacing between related elements.
 
@@ -19,7 +19,7 @@ export function SpaceExample() {
 }
 ```
 
-## Public Space properties in 2.3.1
+## Public Space properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

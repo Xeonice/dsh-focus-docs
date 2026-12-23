@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / TextArea
+# dsh Focus 2.3.2 / TextArea
 
 Use `TextArea` from `@dsh/focus` with React 19. Enter a multiline request, reason or explanation.
 
@@ -14,7 +14,7 @@ export function TextAreaExample() {
 }
 ```
 
-## Public TextArea properties in 2.3.1
+## Public TextArea properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

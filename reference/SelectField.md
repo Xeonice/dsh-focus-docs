@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / SelectField
+# dsh Focus 2.3.2 / SelectField
 
 Use `SelectField` from `@dsh/focus` with React 19. Pick one value from a fixed set using native option children.
 
@@ -19,7 +19,7 @@ export function SelectFieldExample() {
 }
 ```
 
-## Public SelectField properties in 2.3.1
+## Public SelectField properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

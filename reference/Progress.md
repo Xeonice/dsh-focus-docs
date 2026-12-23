@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Progress
+# dsh Focus 2.3.2 / Progress
 
 Use `Progress` from `@dsh/focus` with React 19. Show a known completion value.
 
@@ -14,7 +14,7 @@ export function ProgressExample() {
 }
 ```
 
-## Public Progress properties in 2.3.1
+## Public Progress properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

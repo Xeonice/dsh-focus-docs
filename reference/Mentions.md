@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Mentions
+# dsh Focus 2.3.2 / Mentions
 
 Use `Mentions` from `@dsh/focus` with React 19. Insert or replace a named reference at the text cursor.
 
@@ -14,7 +14,7 @@ export function MentionsExample() {
 }
 ```
 
-## Public Mentions properties in 2.3.1
+## Public Mentions properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

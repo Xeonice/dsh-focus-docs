@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / ChartCursor
+# dsh Focus 2.3.2 / ChartCursor
 
 Use `ChartCursor` from `@dsh/focus` with React 19. Inspect a point or bucket in a chart with keyboard support.
 
@@ -26,7 +26,7 @@ export function ChartCursorExample() {
 }
 ```
 
-## Public ChartCursor properties in 2.3.1
+## Public ChartCursor properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

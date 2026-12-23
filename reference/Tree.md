@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Tree
+# dsh Focus 2.3.2 / Tree
 
 Use `Tree` from `@dsh/focus` with React 19. Browse a hierarchy of expandable items.
 
@@ -21,7 +21,7 @@ export function TreeExample() {
 }
 ```
 
-## Public Tree properties in 2.3.1
+## Public Tree properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

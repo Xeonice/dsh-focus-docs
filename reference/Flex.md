@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Flex
+# dsh Focus 2.3.2 / Flex
 
 Use `Flex` from `@dsh/focus` with React 19. Align a group of controls on a single axis.
 
@@ -19,7 +19,7 @@ export function FlexExample() {
 }
 ```
 
-## Public Flex properties in 2.3.1
+## Public Flex properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

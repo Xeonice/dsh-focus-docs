@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / App
+# dsh Focus 2.3.2 / App
 
 Use `App` from `@dsh/focus` with React 19. Provide application-scoped feedback surfaces.
 
@@ -14,7 +14,7 @@ export function AppExample() {
 }
 ```
 
-## Public App properties in 2.3.1
+## Public App properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

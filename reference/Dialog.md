@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Dialog
+# dsh Focus 2.3.2 / Dialog
 
 Use `Dialog` from `@dsh/focus` with React 19. Confirm a decision in a modal. Backdrop dismissal requests cancellation by default. Set dismissOnBackdrop to false to disable that path. The ReviewReason example preserves an editable reason when the dialog closes. Set scope to a stable key derived from the actor, project, environment, request and revision. When this identity changes, React remounts ReasonDraft and clears the text. Clear one-time confirmation words on close.
 
@@ -41,7 +41,7 @@ function ReasonDraft() {
 }
 ```
 
-## Public Dialog properties in 2.3.1
+## Public Dialog properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

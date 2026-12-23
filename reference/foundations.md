@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Shared design rules
+# dsh Focus 2.3.2 / Shared design rules
 
 Use the same monochrome hierarchy in the workspace and administration screens. Reserve semantic color for state and accompany it with text. Use the installed Theme component for light and dark mode. Never override token values or rely on internal class names.
 

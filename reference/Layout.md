@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Layout
+# dsh Focus 2.3.2 / Layout
 
 Use `Layout` from `@dsh/focus` with React 19. Arrange content within an application shell.
 
@@ -14,7 +14,7 @@ export function LayoutExample() {
 }
 ```
 
-## Public Layout properties in 2.3.1
+## Public Layout properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

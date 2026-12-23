@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Splitter
+# dsh Focus 2.3.2 / Splitter
 
 Use `Splitter` from `@dsh/focus` with React 19. Resize adjacent panels with a labelled divider.
 
@@ -14,7 +14,7 @@ export function SplitterExample() {
 }
 ```
 
-## Public Splitter properties in 2.3.1
+## Public Splitter properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

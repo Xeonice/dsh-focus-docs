@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Tabs
+# dsh Focus 2.3.2 / Tabs
 
 Use `Tabs` from `@dsh/focus` with React 19. Switch related views of the same entity without losing context.
 
@@ -26,7 +26,7 @@ export function TabsExample() {
 }
 ```
 
-## Public Tabs properties in 2.3.1
+## Public Tabs properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

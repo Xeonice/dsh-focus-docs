@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Link
+# dsh Focus 2.3.2 / Link
 
 Use `Link` from `@dsh/focus` with React 19. Navigate to a URL while preserving native link behavior.
 
@@ -14,7 +14,7 @@ export function LinkExample() {
 }
 ```
 
-## Public Link properties in 2.3.1
+## Public Link properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

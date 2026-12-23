@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / CommandSearch
+# dsh Focus 2.3.2 / CommandSearch
 
 Use `CommandSearch` from `@dsh/focus` with React 19. Search visible commands and select one result.
 
@@ -27,7 +27,7 @@ export function CommandSearchExample({ act }: { act: (id: string) => void }) {
 }
 ```
 
-## Public CommandSearch properties in 2.3.1
+## Public CommandSearch properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

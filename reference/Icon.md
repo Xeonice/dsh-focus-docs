@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Icon
+# dsh Focus 2.3.2 / Icon
 
 Use `Icon` from `@dsh/focus` with React 19. Choose a named icon from the public icon set.
 
@@ -14,7 +14,7 @@ export function IconExample() {
 }
 ```
 
-## Public Icon properties in 2.3.1
+## Public Icon properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

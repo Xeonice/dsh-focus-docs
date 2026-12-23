@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Theme
+# dsh Focus 2.3.2 / Theme
 
 Use `Theme` from `@dsh/focus` with React 19. Apply light or dark mode to a component tree.
 
@@ -25,7 +25,7 @@ export function ThemedApp({
 }
 ```
 
-## Public Theme properties in 2.3.1
+## Public Theme properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

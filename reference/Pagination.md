@@ -1,4 +1,4 @@
-# dsh Focus 2.3.1 / Pagination
+# dsh Focus 2.3.2 / Pagination
 
 Use `Pagination` from `@dsh/focus` with React 19. Move through pages of items.
 
@@ -14,7 +14,7 @@ export function PaginationExample() {
 }
 ```
 
-## Public Pagination properties in 2.3.1
+## Public Pagination properties in 2.3.2
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
