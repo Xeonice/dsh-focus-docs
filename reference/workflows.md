@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 workflow recipes for agents
+# dsh Focus 2.3.3 workflow recipes for agents
 
 Use the local version of @dsh/focus for implementation. The public docs cover shared behavior. Product-specific permissions, private rules and real transactions belong in the host application.
 
@@ -14,7 +14,7 @@ npx --no-install dsh-focus init src --dry-run
 
 ## Verify the indexed component release
 
-Ask Context7 for the dsh Focus release fingerprint in /xeonice/dsh-focus-docs. Compare it with reference/release.md at tag v2.3.2. The Sync Context7 job verifies this fingerprint after publication. If the indexed version differs from the installed version, use the local CLI and type declarations for the project. Choose the draft example for persistent input and the typed example for one-time confirmation.
+Ask Context7 for the dsh Focus release fingerprint in /xeonice/dsh-focus-docs. Compare it with reference/release.md at tag v2.3.3. The Sync Context7 job verifies this fingerprint after publication. If the indexed version differs from the installed version, use the local CLI and type declarations for the project. Choose the draft example for persistent input and the typed example for one-time confirmation.
 
 ```sh
 npm ls @dsh/focus --depth=0

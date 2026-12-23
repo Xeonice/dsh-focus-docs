@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Dropdown
+# dsh Focus 2.3.3 / Dropdown
 
 Use `Dropdown` from `@dsh/focus` with React 19. Present a list of actions from a labelled trigger.
 
@@ -26,7 +26,7 @@ export function DropdownExample() {
 }
 ```
 
-## Public Dropdown properties in 2.3.2
+## Public Dropdown properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

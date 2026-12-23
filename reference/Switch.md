@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Switch
+# dsh Focus 2.3.3 / Switch
 
 Use `Switch` from `@dsh/focus` with React 19. Apply a reversible, low-risk binary setting immediately.
 
@@ -14,7 +14,7 @@ export function SwitchExample() {
 }
 ```
 
-## Public Switch properties in 2.3.2
+## Public Switch properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

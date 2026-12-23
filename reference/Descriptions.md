@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Descriptions
+# dsh Focus 2.3.3 / Descriptions
 
 Use `Descriptions` from `@dsh/focus` with React 19. Show labelled values for a single entity.
 
@@ -14,7 +14,7 @@ export function DescriptionsExample() {
 }
 ```
 
-## Public Descriptions properties in 2.3.2
+## Public Descriptions properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

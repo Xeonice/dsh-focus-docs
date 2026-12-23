@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Checkbox
+# dsh Focus 2.3.3 / Checkbox
 
 Use `Checkbox` from `@dsh/focus` with React 19. Select independent options and summarize a partial selection.
 
@@ -14,7 +14,7 @@ export function CheckboxExample() {
 }
 ```
 
-## Public Checkbox properties in 2.3.2
+## Public Checkbox properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

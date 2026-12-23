@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / BorderBeam
+# dsh Focus 2.3.3 / BorderBeam
 
 Use `BorderBeam` from `@dsh/focus` with React 19. Briefly highlight changed content.
 
@@ -14,7 +14,7 @@ export function BorderBeamExample() {
 }
 ```
 
-## Public BorderBeam properties in 2.3.2
+## Public BorderBeam properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

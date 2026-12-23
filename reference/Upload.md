@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Upload
+# dsh Focus 2.3.3 / Upload
 
 Use `Upload` from `@dsh/focus` with React 19. Select files for an application-managed upload.
 
@@ -14,7 +14,7 @@ export function UploadExample() {
 }
 ```
 
-## Public Upload properties in 2.3.2
+## Public Upload properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

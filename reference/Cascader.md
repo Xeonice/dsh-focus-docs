@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Cascader
+# dsh Focus 2.3.3 / Cascader
 
 Use `Cascader` from `@dsh/focus` with React 19. Select a hierarchical path one level at a time.
 
@@ -21,7 +21,7 @@ export function CascaderExample() {
 }
 ```
 
-## Public Cascader properties in 2.3.2
+## Public Cascader properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

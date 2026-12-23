@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Radio
+# dsh Focus 2.3.3 / Radio
 
 Use `Radio` from `@dsh/focus` with React 19. Choose one item from a visible option group.
 
@@ -22,7 +22,7 @@ export function RadioExample() {
 }
 ```
 
-## Public Radio properties in 2.3.2
+## Public Radio properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

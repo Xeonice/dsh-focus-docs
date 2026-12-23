@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Form
+# dsh Focus 2.3.3 / Form
 
 Use `Form` from `@dsh/focus` with React 19. Group inputs, validation and submission in a labelled form.
 
@@ -18,7 +18,7 @@ export function FormExample({ act }: { act: () => void }) {
 }
 ```
 
-## Public Form properties in 2.3.2
+## Public Form properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

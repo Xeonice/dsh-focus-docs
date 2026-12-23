@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / InputNumber
+# dsh Focus 2.3.3 / InputNumber
 
 Use `InputNumber` from `@dsh/focus` with React 19. Enter a numeric value with suitable bounds.
 
@@ -14,7 +14,7 @@ export function InputNumberExample() {
 }
 ```
 
-## Public InputNumber properties in 2.3.2
+## Public InputNumber properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

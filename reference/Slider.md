@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Slider
+# dsh Focus 2.3.3 / Slider
 
 Use `Slider` from `@dsh/focus` with React 19. Adjust a numeric value along a range.
 
@@ -14,7 +14,7 @@ export function SliderExample() {
 }
 ```
 
-## Public Slider properties in 2.3.2
+## Public Slider properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Popconfirm
+# dsh Focus 2.3.3 / Popconfirm
 
 Use `Popconfirm` from `@dsh/focus` with React 19. Ask for a quick confirmation near a low-risk action.
 
@@ -21,7 +21,7 @@ export function PopconfirmExample({ act }: { act: () => void }) {
 }
 ```
 
-## Public Popconfirm properties in 2.3.2
+## Public Popconfirm properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / ResizeHandle
+# dsh Focus 2.3.3 / ResizeHandle
 
 Use `ResizeHandle` from `@dsh/focus` with React 19. Resize a pane within bounds with a reset value.
 
@@ -28,7 +28,7 @@ export function ResizeHandleExample() {
 }
 ```
 
-## Public ResizeHandle properties in 2.3.2
+## Public ResizeHandle properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

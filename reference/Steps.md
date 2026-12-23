@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Steps
+# dsh Focus 2.3.3 / Steps
 
 Use `Steps` from `@dsh/focus` with React 19. Show progress through an ordered workflow.
 
@@ -14,7 +14,7 @@ export function StepsExample() {
 }
 ```
 
-## Public Steps properties in 2.3.2
+## Public Steps properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

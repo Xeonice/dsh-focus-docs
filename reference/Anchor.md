@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Anchor
+# dsh Focus 2.3.3 / Anchor
 
 Use `Anchor` from `@dsh/focus` with React 19. Navigate between sections of long content.
 
@@ -22,7 +22,7 @@ export function AnchorExample() {
 }
 ```
 
-## Public Anchor properties in 2.3.2
+## Public Anchor properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

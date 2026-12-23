@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Menu
+# dsh Focus 2.3.3 / Menu
 
 Use `Menu` from `@dsh/focus` with React 19. Navigate a set of named destinations or actions.
 
@@ -22,7 +22,7 @@ export function MenuExample() {
 }
 ```
 
-## Public Menu properties in 2.3.2
+## Public Menu properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

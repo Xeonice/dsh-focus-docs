@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Rate
+# dsh Focus 2.3.3 / Rate
 
 Use `Rate` from `@dsh/focus` with React 19. Collect a rating.
 
@@ -14,7 +14,7 @@ export function RateExample() {
 }
 ```
 
-## Public Rate properties in 2.3.2
+## Public Rate properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

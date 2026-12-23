@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Divider
+# dsh Focus 2.3.3 / Divider
 
 Use `Divider` from `@dsh/focus` with React 19. Separate adjacent content groups.
 
@@ -14,7 +14,7 @@ export function DividerExample() {
 }
 ```
 
-## Public Divider properties in 2.3.2
+## Public Divider properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

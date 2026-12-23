@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Tour
+# dsh Focus 2.3.3 / Tour
 
 Use `Tour` from `@dsh/focus` with React 19. Explain parts of an existing interface in sequence.
 
@@ -22,7 +22,7 @@ export function TourExample() {
 }
 ```
 
-## Public Tour properties in 2.3.2
+## Public Tour properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Result
+# dsh Focus 2.3.3 / Result
 
 Use `Result` from `@dsh/focus` with React 19. Summarize the outcome of a completed process.
 
@@ -14,7 +14,7 @@ export function ResultExample() {
 }
 ```
 
-## Public Result properties in 2.3.2
+## Public Result properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

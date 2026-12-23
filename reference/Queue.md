@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Queue
+# dsh Focus 2.3.3 / Queue
 
 Use `Queue` from `@dsh/focus` with React 19. Select a task or resource with the keyboard while keeping the list in view.
 
@@ -39,7 +39,7 @@ export function InspectQueue() {
 }
 ```
 
-## Public Queue properties in 2.3.2
+## Public Queue properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

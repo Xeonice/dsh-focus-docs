@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / AutoComplete
+# dsh Focus 2.3.3 / AutoComplete
 
 Use `AutoComplete` from `@dsh/focus` with React 19. Suggest known values while the user types.
 
@@ -22,7 +22,7 @@ export function AutoCompleteExample() {
 }
 ```
 
-## Public AutoComplete properties in 2.3.2
+## Public AutoComplete properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

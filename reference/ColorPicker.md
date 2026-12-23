@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / ColorPicker
+# dsh Focus 2.3.3 / ColorPicker
 
 Use `ColorPicker` from `@dsh/focus` with React 19. Collect a user-selected color value as data.
 
@@ -14,7 +14,7 @@ export function ColorPickerExample() {
 }
 ```
 
-## Public ColorPicker properties in 2.3.2
+## Public ColorPicker properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

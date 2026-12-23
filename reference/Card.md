@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Card
+# dsh Focus 2.3.3 / Card
 
 Use `Card` from `@dsh/focus` with React 19. Group related information in one surface.
 
@@ -14,7 +14,7 @@ export function CardExample() {
 }
 ```
 
-## Public Card properties in 2.3.2
+## Public Card properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

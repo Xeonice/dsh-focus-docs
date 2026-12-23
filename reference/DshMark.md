@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / DshMark
+# dsh Focus 2.3.3 / DshMark
 
 Use `DshMark` from `@dsh/focus` with React 19. Render the shared workspace mark.
 
@@ -14,7 +14,7 @@ export function DshMarkExample() {
 }
 ```
 
-## Public DshMark properties in 2.3.2
+## Public DshMark properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / DatePicker
+# dsh Focus 2.3.3 / DatePicker
 
 Use `DatePicker` from `@dsh/focus` with React 19. Select a date.
 
@@ -14,7 +14,7 @@ export function DatePickerExample() {
 }
 ```
 
-## Public DatePicker properties in 2.3.2
+## Public DatePicker properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

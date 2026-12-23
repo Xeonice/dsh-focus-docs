@@ -1,4 +1,4 @@
-# dsh Focus · 2.3.2
+# dsh Focus · 2.3.3
 
 Reference for the `@dsh/focus` React 19 design system. This repository contains public documentation and a project Skill. Obtain the component package from your project maintainers.
 

@@ -1,4 +1,4 @@
-# dsh Focus 2.3.2 / Popover
+# dsh Focus 2.3.3 / Popover
 
 Use `Popover` from `@dsh/focus` with React 19. Show contextual information near a trigger.
 
@@ -18,7 +18,7 @@ export function PopoverExample() {
 }
 ```
 
-## Public Popover properties in 2.3.2
+## Public Popover properties in 2.3.3
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
