@@ -1,13 +1,13 @@
-# Kijun · 3.1.0
+# Kijun · 3.2.0
 
 Reference for the `@douglas-agent/kijun` React 19 design system. This repository contains public documentation and a project Skill. Install the matching component package from npm in the application directory.
 
 ```sh
-npm install --save-exact @douglas-agent/kijun@3.1.0
+npm install --save-exact @douglas-agent/kijun@3.2.0
 npx --no-install kijun init src
 ```
 
-Browse the [design rules and tokens](reference/foundations.md), [component examples](reference/) and [release fingerprint](reference/release.md). The release contains 84 components, 535 documented properties and 195 Storybook examples.
+Browse the [design rules and tokens](reference/foundations.md), [component examples](reference/) and [release fingerprint](reference/release.md). The release contains 84 components, 536 documented properties and 199 Storybook examples.
 
 ## Agent setup
 

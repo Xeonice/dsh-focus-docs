@@ -1,4 +1,4 @@
-# Kijun 3.1.0 / Shared design rules
+# Kijun 3.2.0 / Shared design rules
 
 Use the same monochrome hierarchy in the workspace and administration screens. Reserve semantic color for state and accompany it with text. Use the installed Theme component for light and dark mode. Never override token values or rely on internal class names.
 
@@ -168,6 +168,7 @@ Token | Light | Dark
 `--ah-sidebar-min` | `200px` | `200px`
 `--ah-sidebar-max` | `312px` | `312px`
 `--ah-rail-width` | `60px` | `60px`
+`--ah-nav-drawer-width` | `236px` | `236px`
 `--ah-nav-target` | `40px` | `40px`
 `--ah-shell-h` | `56px` | `56px`
 `--ah-shell-mobile` | `52px` | `52px`

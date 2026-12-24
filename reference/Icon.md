@@ -1,4 +1,4 @@
-# Kijun 3.1.0 / Icon
+# Kijun 3.2.0 / Icon
 
 Use `Icon` from `@douglas-agent/kijun` with React 19. Choose a named icon from the public icon set.
 
@@ -14,7 +14,7 @@ export function IconExample() {
 }
 ```
 
-## Public Icon properties in 3.1.0
+## Public Icon properties in 3.2.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

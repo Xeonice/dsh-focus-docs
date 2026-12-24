@@ -1,4 +1,4 @@
-# Kijun 3.1.0 / Tree
+# Kijun 3.2.0 / Tree
 
 Use `Tree` from `@douglas-agent/kijun` with React 19. Browse a hierarchy of expandable items.
 
@@ -21,7 +21,7 @@ export function TreeExample() {
 }
 ```
 
-## Public Tree properties in 3.1.0
+## Public Tree properties in 3.2.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,6 +1,6 @@
-# Kijun 3.1.0 / Queue
+# Kijun 3.2.0 / Queue
 
-Use `Queue` from `@douglas-agent/kijun` with React 19. Select a task or resource by stable ID. Keep focus and details in sync. Keep short status words intact. Clear search, filters and selection when the access scope changes.
+Use `Queue` from `@douglas-agent/kijun` with React 19. Select by stable ID. Distinguish duplicate names with a short resource alias, applicant and ticket. Keep meta to one time and use statusPlacement="end" for an intact status. Clear search, filters and selection on scope changes. A changing selection must never retarget an open approval.
 
 ## Queue example
 
@@ -11,8 +11,8 @@ import { useId, useState } from 'react'
 import { Queue, SplitView } from '@douglas-agent/kijun'
 
 const rows = [
-  { id: 'a', title: '校对名称', subtitle: '示例一', status: '待处理' },
-  { id: 'b', title: '确认范围', subtitle: '示例二', status: '已完成' },
+  { id: 'a', title: '报表甲', subtitle: '成员一 · T-01', meta: '15:00', status: '待审批' },
+  { id: 'b', title: '报表乙', subtitle: '成员二 · T-02', meta: '16:00', status: '待审批' },
 ]
 
 export function InspectQueue() {
@@ -21,11 +21,12 @@ export function InspectQueue() {
   const selected = rows.find((row) => row.id === value)
   return (
     <SplitView
-      label="任务详情"
+      label="申请详情"
       panelId={panel}
       queue={
         <Queue
-          label="任务"
+          label="待审申请与截止时间"
+          statusPlacement="end"
           controls={panel}
           items={rows}
           value={value}
@@ -33,13 +34,17 @@ export function InspectQueue() {
         />
       }
     >
-      {selected?.title}
+      {selected && (
+        <span>
+          {selected.title} · {selected.subtitle} · 审批截止 {selected.meta}
+        </span>
+      )}
     </SplitView>
   )
 }
 ```
 
-## Public Queue properties in 3.1.0
+## Public Queue properties in 3.2.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

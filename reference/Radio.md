@@ -1,4 +1,4 @@
-# Kijun 3.1.0 / Radio
+# Kijun 3.2.0 / Radio
 
 Use `Radio` from `@douglas-agent/kijun` with React 19. Choose one item from a visible option group.
 
@@ -22,7 +22,7 @@ export function RadioExample() {
 }
 ```
 
-## Public Radio properties in 3.1.0
+## Public Radio properties in 3.2.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

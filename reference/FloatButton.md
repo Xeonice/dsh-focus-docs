@@ -1,4 +1,4 @@
-# Kijun 3.1.0 / FloatButton
+# Kijun 3.2.0 / FloatButton
 
 Use `FloatButton` from `@douglas-agent/kijun` with React 19. Keep a frequently used action accessible on a long page.
 
@@ -14,7 +14,7 @@ export function FloatButtonExample() {
 }
 ```
 
-## Public FloatButton properties in 3.1.0
+## Public FloatButton properties in 3.2.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

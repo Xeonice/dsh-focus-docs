@@ -1,4 +1,4 @@
-# Kijun 3.1.0 / CodeDiff
+# Kijun 3.2.0 / CodeDiff
 
 Use `CodeDiff` from `@douglas-agent/kijun` with React 19. Review line changes before approval or during audit.
 
@@ -22,7 +22,7 @@ export function CodeDiffExample() {
 }
 ```
 
-## Public CodeDiff properties in 3.1.0
+## Public CodeDiff properties in 3.2.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

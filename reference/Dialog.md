@@ -1,4 +1,4 @@
-# Kijun 3.1.0 / Dialog
+# Kijun 3.2.0 / Dialog
 
 Use `Dialog` from `@douglas-agent/kijun` with React 19. Confirm a decision in a modal. Backdrop dismissal requests cancellation by default. Set dismissOnBackdrop to false to disable that path. The ReviewReason example preserves an editable reason when the dialog closes. Set scope to a stable key derived from the actor, project, environment, request and revision. When this identity changes, React remounts ReasonDraft and clears the text. Clear one-time confirmation words on close.
 
@@ -21,7 +21,9 @@ function ReasonDraft() {
   const close = () => setOpen(false)
   return (
     <>
-      <Button onClick={() => setOpen(true)}>填写审批原因</Button>
+      <Button aria-haspopup="dialog" onClick={() => setOpen(true)}>
+        填写审批原因
+      </Button>
       <Dialog
         open={open}
         title="审批原因"
@@ -41,7 +43,7 @@ function ReasonDraft() {
 }
 ```
 
-## Public Dialog properties in 3.1.0
+## Public Dialog properties in 3.2.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -61,7 +63,7 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Dialog locally
 
-Storybook IDs: `kijun-dialog--default`, `kijun-dialog--typed`, `kijun-dialog--busy`, `kijun-dialog--draft`.
+Storybook IDs: `kijun-dialog--default`, `kijun-dialog--typed`, `kijun-dialog--busy`, `kijun-dialog--draft`, `kijun-dialog--receipt-recovery`.
 
 ```sh
 npx --no-install kijun show Dialog --json

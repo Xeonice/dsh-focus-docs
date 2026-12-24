@@ -1,4 +1,4 @@
-# Kijun 3.1.0 / Skeleton
+# Kijun 3.2.0 / Skeleton
 
 Use `Skeleton` from `@douglas-agent/kijun` with React 19. Reserve space while the initial response loads.
 
@@ -14,7 +14,7 @@ export function SkeletonExample() {
 }
 ```
 
-## Public Skeleton properties in 3.1.0
+## Public Skeleton properties in 3.2.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
