@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / TreeSelect
+# Kijun 3.0.1 / TreeSelect
 
 Use `TreeSelect` from `@douglas-agent/kijun` with React 19. Pick a value from hierarchical options.
 
@@ -21,7 +21,7 @@ export function TreeSelectExample() {
 }
 ```
 
-## Public TreeSelect properties in 3.0.0
+## Public TreeSelect properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

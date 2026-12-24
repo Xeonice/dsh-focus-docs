@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / DataTable
+# Kijun 3.0.1 / DataTable
 
 Use `DataTable` from `@douglas-agent/kijun` with React 19. Compare structured rows with headers, a caption and stable row keys.
 
@@ -21,7 +21,7 @@ export function DataTableExample() {
 }
 ```
 
-## Public DataTable properties in 3.0.0
+## Public DataTable properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

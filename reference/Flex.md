@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Flex
+# Kijun 3.0.1 / Flex
 
 Use `Flex` from `@douglas-agent/kijun` with React 19. Align a group of controls on a single axis.
 
@@ -19,7 +19,7 @@ export function FlexExample() {
 }
 ```
 
-## Public Flex properties in 3.0.0
+## Public Flex properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

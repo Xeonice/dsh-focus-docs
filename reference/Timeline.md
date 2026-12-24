@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Timeline
+# Kijun 3.0.1 / Timeline
 
 Use `Timeline` from `@douglas-agent/kijun` with React 19. Review an ordered sequence of events.
 
@@ -14,7 +14,7 @@ export function TimelineExample() {
 }
 ```
 
-## Public Timeline properties in 3.0.0
+## Public Timeline properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Button
+# Kijun 3.0.1 / Button
 
 Use `Button` from `@douglas-agent/kijun` with React 19. Trigger a primary, secondary, quiet or dangerous action. Disable duplicate submissions during loading.
 
@@ -18,7 +18,7 @@ export function SaveAction({ saving, save }: { saving: boolean; save: () => void
 }
 ```
 
-## Public Button properties in 3.0.0
+## Public Button properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Menu
+# Kijun 3.0.1 / Menu
 
 Use `Menu` from `@douglas-agent/kijun` with React 19. Navigate a set of named destinations or actions.
 
@@ -22,7 +22,7 @@ export function MenuExample() {
 }
 ```
 
-## Public Menu properties in 3.0.0
+## Public Menu properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Link
+# Kijun 3.0.1 / Link
 
 Use `Link` from `@douglas-agent/kijun` with React 19. Navigate to a URL while preserving native link behavior.
 
@@ -14,7 +14,7 @@ export function LinkExample() {
 }
 ```
 
-## Public Link properties in 3.0.0
+## Public Link properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

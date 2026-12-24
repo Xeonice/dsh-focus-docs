@@ -1,9 +1,9 @@
-# Kijun · 3.0.0
+# Kijun · 3.0.1
 
 Reference for the `@douglas-agent/kijun` React 19 design system. This repository contains public documentation and a project Skill. Install the matching component package from npm in the application directory.
 
 ```sh
-npm install --save-exact @douglas-agent/kijun@3.0.0
+npm install --save-exact @douglas-agent/kijun@3.0.1
 npx --no-install kijun init src
 ```
 

@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Status
+# Kijun 3.0.1 / Status
 
 Use `Status` from `@douglas-agent/kijun` with React 19. Pair a short status label with a visual indicator.
 
@@ -14,7 +14,7 @@ export function StatusExample() {
 }
 ```
 
-## Public Status properties in 3.0.0
+## Public Status properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

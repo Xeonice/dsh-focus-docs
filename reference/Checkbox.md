@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Checkbox
+# Kijun 3.0.1 / Checkbox
 
 Use `Checkbox` from `@douglas-agent/kijun` with React 19. Select independent options and summarize a partial selection.
 
@@ -14,7 +14,7 @@ export function CheckboxExample() {
 }
 ```
 
-## Public Checkbox properties in 3.0.0
+## Public Checkbox properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

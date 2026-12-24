@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Cascader
+# Kijun 3.0.1 / Cascader
 
 Use `Cascader` from `@douglas-agent/kijun` with React 19. Select a hierarchical path one level at a time.
 
@@ -21,7 +21,7 @@ export function CascaderExample() {
 }
 ```
 
-## Public Cascader properties in 3.0.0
+## Public Cascader properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

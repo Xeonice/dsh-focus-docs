@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / BorderBeam
+# Kijun 3.0.1 / BorderBeam
 
 Use `BorderBeam` from `@douglas-agent/kijun` with React 19. Briefly highlight changed content.
 
@@ -14,7 +14,7 @@ export function BorderBeamExample() {
 }
 ```
 
-## Public BorderBeam properties in 3.0.0
+## Public BorderBeam properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

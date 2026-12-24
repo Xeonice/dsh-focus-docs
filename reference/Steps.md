@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Steps
+# Kijun 3.0.1 / Steps
 
 Use `Steps` from `@douglas-agent/kijun` with React 19. Show progress through an ordered workflow.
 
@@ -14,7 +14,7 @@ export function StepsExample() {
 }
 ```
 
-## Public Steps properties in 3.0.0
+## Public Steps properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

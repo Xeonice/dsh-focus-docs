@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Image
+# Kijun 3.0.1 / Image
 
 Use `Image` from `@douglas-agent/kijun` with React 19. Render an image with alternative text.
 
@@ -14,7 +14,7 @@ export function ImageExample() {
 }
 ```
 
-## Public Image properties in 3.0.0
+## Public Image properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

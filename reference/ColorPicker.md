@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / ColorPicker
+# Kijun 3.0.1 / ColorPicker
 
 Use `ColorPicker` from `@douglas-agent/kijun` with React 19. Collect a user-selected color value as data.
 
@@ -14,7 +14,7 @@ export function ColorPickerExample() {
 }
 ```
 
-## Public ColorPicker properties in 3.0.0
+## Public ColorPicker properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

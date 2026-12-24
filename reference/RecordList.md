@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / RecordList
+# Kijun 3.0.1 / RecordList
 
 Use `RecordList` from `@douglas-agent/kijun` with React 19. Show a list of related records.
 
@@ -14,7 +14,7 @@ export function RecordListExample() {
 }
 ```
 
-## Public RecordList properties in 3.0.0
+## Public RecordList properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

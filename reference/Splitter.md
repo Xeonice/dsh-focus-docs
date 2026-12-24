@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Splitter
+# Kijun 3.0.1 / Splitter
 
 Use `Splitter` from `@douglas-agent/kijun` with React 19. Resize adjacent panels with a labelled divider.
 
@@ -14,7 +14,7 @@ export function SplitterExample() {
 }
 ```
 
-## Public Splitter properties in 3.0.0
+## Public Splitter properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

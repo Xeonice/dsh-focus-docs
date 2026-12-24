@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Rate
+# Kijun 3.0.1 / Rate
 
 Use `Rate` from `@douglas-agent/kijun` with React 19. Collect a rating.
 
@@ -14,7 +14,7 @@ export function RateExample() {
 }
 ```
 
-## Public Rate properties in 3.0.0
+## Public Rate properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

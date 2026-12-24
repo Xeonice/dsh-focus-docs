@@ -1,4 +1,4 @@
-# Kijun 3.0.0 / Popconfirm
+# Kijun 3.0.1 / Popconfirm
 
 Use `Popconfirm` from `@douglas-agent/kijun` with React 19. Ask for a quick confirmation near a low-risk action.
 
@@ -21,7 +21,7 @@ export function PopconfirmExample({ act }: { act: () => void }) {
 }
 ```
 
-## Public Popconfirm properties in 3.0.0
+## Public Popconfirm properties in 3.0.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
