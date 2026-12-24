@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / InputNumber
+# Kijun 3.1.0 / InputNumber
 
 Use `InputNumber` from `@douglas-agent/kijun` with React 19. Enter a numeric value with suitable bounds.
 
@@ -14,7 +14,7 @@ export function InputNumberExample() {
 }
 ```
 
-## Public InputNumber properties in 3.0.1
+## Public InputNumber properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

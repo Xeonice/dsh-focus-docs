@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / Typography
+# Kijun 3.1.0 / Typography
 
 Use `Typography` from `@douglas-agent/kijun` with React 19. Set the hierarchy for titles, body content and supporting text.
 
@@ -14,7 +14,7 @@ export function TypographyExample() {
 }
 ```
 
-## Public Typography properties in 3.0.1
+## Public Typography properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / Upload
+# Kijun 3.1.0 / Upload
 
 Use `Upload` from `@douglas-agent/kijun` with React 19. Select files for an application-managed upload.
 
@@ -14,7 +14,7 @@ export function UploadExample() {
 }
 ```
 
-## Public Upload properties in 3.0.1
+## Public Upload properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

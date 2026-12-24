@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / Collapse
+# Kijun 3.1.0 / Collapse
 
 Use `Collapse` from `@douglas-agent/kijun` with React 19. Disclose additional information under a title.
 
@@ -14,7 +14,7 @@ export function CollapseExample() {
 }
 ```
 
-## Public Collapse properties in 3.0.1
+## Public Collapse properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

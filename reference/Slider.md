@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / Slider
+# Kijun 3.1.0 / Slider
 
 Use `Slider` from `@douglas-agent/kijun` with React 19. Adjust a numeric value along a range.
 
@@ -14,7 +14,7 @@ export function SliderExample() {
 }
 ```
 
-## Public Slider properties in 3.0.1
+## Public Slider properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

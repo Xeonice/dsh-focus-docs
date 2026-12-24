@@ -1,6 +1,6 @@
-# Kijun 3.0.1 / Flex
+# Kijun 3.1.0 / Flex
 
-Use `Flex` from `@douglas-agent/kijun` with React 19. Align a group of controls on a single axis.
+Use `Flex` from `@douglas-agent/kijun` with React 19. Align controls on one axis. Use as="span" inside a Button for non-interactive inline labels. Check the visible text color on the actual selected background in both themes.
 
 ## Flex example
 
@@ -19,11 +19,12 @@ export function FlexExample() {
 }
 ```
 
-## Public Flex properties in 3.0.1
+## Public Flex properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
 - `children` (required) accepts `ReactNode`.
+- `as` (optional) accepts `"div" | "span"`. Default: `'div'`.
 - `gap` (optional) accepts `0 | 4 | 8 | 12 | 16 | 20 | 24 | 32`. Default: `12`.
 - `vertical` (optional) accepts `boolean`. Default: `false`.
 - `wrap` (optional) accepts `boolean`. Default: `true`.
@@ -33,7 +34,7 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check Flex locally
 
-Storybook IDs: `kijun-flex--default`, `kijun-flex--alternative`.
+Storybook IDs: `kijun-flex--default`, `kijun-flex--alternative`, `kijun-flex--selected-label`.
 
 ```sh
 npx --no-install kijun show Flex --json

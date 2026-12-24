@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / Space
+# Kijun 3.1.0 / Space
 
 Use `Space` from `@douglas-agent/kijun` with React 19. Apply consistent spacing between related elements.
 
@@ -19,7 +19,7 @@ export function SpaceExample() {
 }
 ```
 
-## Public Space properties in 3.0.1
+## Public Space properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,6 +1,6 @@
-# Kijun 3.0.1 / Queue
+# Kijun 3.1.0 / Queue
 
-Use `Queue` from `@douglas-agent/kijun` with React 19. Select a task or resource with the keyboard while keeping the list in view.
+Use `Queue` from `@douglas-agent/kijun` with React 19. Select a task or resource by stable ID. Keep focus and details in sync. Keep short status words intact. Clear search, filters and selection when the access scope changes.
 
 ## Queue example
 
@@ -39,7 +39,7 @@ export function InspectQueue() {
 }
 ```
 
-## Public Queue properties in 3.0.1
+## Public Queue properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

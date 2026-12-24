@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / Watermark
+# Kijun 3.1.0 / Watermark
 
 Use `Watermark` from `@douglas-agent/kijun` with React 19. Mark a preview with attribution or ownership text.
 
@@ -14,7 +14,7 @@ export function WatermarkExample() {
 }
 ```
 
-## Public Watermark properties in 3.0.1
+## Public Watermark properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

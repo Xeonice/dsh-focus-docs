@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / QRCode
+# Kijun 3.1.0 / QRCode
 
 Use `QRCode` from `@douglas-agent/kijun` with React 19. Encode a value as a labelled QR code.
 
@@ -14,7 +14,7 @@ export function QRCodeExample() {
 }
 ```
 
-## Public QRCode properties in 3.0.1
+## Public QRCode properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

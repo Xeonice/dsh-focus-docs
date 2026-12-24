@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / Avatar
+# Kijun 3.1.0 / Avatar
 
 Use `Avatar` from `@douglas-agent/kijun` with React 19. Represent a named person or account.
 
@@ -14,7 +14,7 @@ export function AvatarExample() {
 }
 ```
 
-## Public Avatar properties in 3.0.1
+## Public Avatar properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

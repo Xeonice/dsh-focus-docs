@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / Anchor
+# Kijun 3.1.0 / Anchor
 
 Use `Anchor` from `@douglas-agent/kijun` with React 19. Navigate between sections of long content.
 
@@ -22,7 +22,7 @@ export function AnchorExample() {
 }
 ```
 
-## Public Anchor properties in 3.0.1
+## Public Anchor properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

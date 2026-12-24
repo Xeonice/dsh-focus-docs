@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / Grid
+# Kijun 3.1.0 / Grid
 
 Use `Grid` from `@douglas-agent/kijun` with React 19. Arrange related content in responsive columns.
 
@@ -19,7 +19,7 @@ export function GridExample() {
 }
 ```
 
-## Public Grid properties in 3.0.1
+## Public Grid properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

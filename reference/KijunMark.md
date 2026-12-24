@@ -1,4 +1,4 @@
-# Kijun 3.0.1 / KijunMark
+# Kijun 3.1.0 / KijunMark
 
 Use `KijunMark` from `@douglas-agent/kijun` with React 19. Render the shared K symbol in a collapsed sidebar or the full wordmark in a header. Use only one form at a time.
 
@@ -14,7 +14,7 @@ export function KijunMarkExample() {
 }
 ```
 
-## Public KijunMark properties in 3.0.1
+## Public KijunMark properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

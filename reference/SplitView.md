@@ -1,6 +1,6 @@
-# Kijun 3.0.1 / SplitView
+# Kijun 3.1.0 / SplitView
 
-Use `SplitView` from `@douglas-agent/kijun` with React 19. Place a selectable queue beside its detail panel. Connect the queue controls to the panel ID.
+Use `SplitView` from `@douglas-agent/kijun` with React 19. Place an embedded queue beside its detail panel. Connect controls to the panel ID. Stack at 890px of container width. A full home page uses the 950px viewport breakpoint instead.
 
 ## SplitView example
 
@@ -18,7 +18,7 @@ export function SplitViewExample() {
 }
 ```
 
-## Public SplitView properties in 3.0.1
+## Public SplitView properties in 3.1.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
