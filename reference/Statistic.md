@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / Statistic
+# Kijun 3.5.0 / Statistic
 
 Use `Statistic` from `@douglas-agent/kijun` with React 19. Display a labelled metric.
 
@@ -14,7 +14,7 @@ export function StatisticExample() {
 }
 ```
 
-## Public Statistic properties in 3.4.1
+## Public Statistic properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

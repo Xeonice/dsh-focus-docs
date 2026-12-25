@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / AccountMenu
+# Kijun 3.5.0 / AccountMenu
 
 Use `AccountMenu` from `@douglas-agent/kijun` with React 19. Display only a 32px avatar in the header. Read the full name and role inside its menu. Pass the same settings to AppShell through account.
 
@@ -14,7 +14,7 @@ export function AccountMenuExample() {
 }
 ```
 
-## Public AccountMenu properties in 3.4.1
+## Public AccountMenu properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

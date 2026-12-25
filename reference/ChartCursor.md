@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / ChartCursor
+# Kijun 3.5.0 / ChartCursor
 
 Use `ChartCursor` from `@douglas-agent/kijun` with React 19. Inspect a point or bucket in a chart with keyboard support.
 
@@ -26,7 +26,7 @@ export function ChartCursorExample() {
 }
 ```
 
-## Public ChartCursor properties in 3.4.1
+## Public ChartCursor properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

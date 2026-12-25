@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / Notification
+# Kijun 3.5.0 / Notification
 
 Use `Notification` from `@douglas-agent/kijun` with React 19. Describe an event that may require further attention.
 
@@ -14,7 +14,7 @@ export function NotificationExample() {
 }
 ```
 
-## Public Notification properties in 3.4.1
+## Public Notification properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

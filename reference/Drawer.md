@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / Drawer
+# Kijun 3.5.0 / Drawer
 
 Use `Drawer` from `@douglas-agent/kijun` with React 19. Use variant="navigation" for an opaque narrow navigation drawer. It defaults to start placement, uses --ah-bg-rail and --ah-nav-drawer-width (236px), and keeps at least 32px for the backdrop. Detail drawers retain their default size. Like Dialog, Drawer falls back to its title if the focused control becomes unavailable. On dismissal restore focus to the original control if it still represents the same object.
 
@@ -32,7 +32,7 @@ export function DrawerExample() {
 }
 ```
 
-## Public Drawer properties in 3.4.1
+## Public Drawer properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

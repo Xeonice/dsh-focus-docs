@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / Descriptions
+# Kijun 3.5.0 / Descriptions
 
 Use `Descriptions` from `@douglas-agent/kijun` with React 19. Show labelled values for a single entity.
 
@@ -14,7 +14,7 @@ export function DescriptionsExample() {
 }
 ```
 
-## Public Descriptions properties in 3.4.1
+## Public Descriptions properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

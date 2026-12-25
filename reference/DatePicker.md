@@ -1,6 +1,6 @@
-# Kijun 3.4.1 / DatePicker
+# Kijun 3.5.0 / DatePicker
 
-Use `DatePicker` from `@douglas-agent/kijun` with React 19. Select a date.
+Use `DatePicker` from `@douglas-agent/kijun` with React 19. Select a date with the system picker. Show the time zone beside it.
 
 ## DatePicker example
 
@@ -14,7 +14,7 @@ export function DatePickerExample() {
 }
 ```
 
-## Public DatePicker properties in 3.4.1
+## Public DatePicker properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

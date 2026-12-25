@@ -1,6 +1,6 @@
-# Kijun 3.4.1 / DetailLayout
+# Kijun 3.5.0 / DetailLayout
 
-Use `DetailLayout` from `@douglas-agent/kijun` with React 19. Display an optional context column and a page header with a return link. The column yields space on smaller containers.
+Use `DetailLayout` from `@douglas-agent/kijun` with React 19. Display an optional context column and a page header with a return link. The column has its own 14px padding and yields space on smaller containers.
 
 ## DetailLayout example
 
@@ -21,7 +21,7 @@ export function DetailLayoutExample() {
 }
 ```
 
-## Public DetailLayout properties in 3.4.1
+## Public DetailLayout properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / Tooltip
+# Kijun 3.5.0 / Tooltip
 
 Use `Tooltip` from `@douglas-agent/kijun` with React 19. Explain a control with supplementary text.
 
@@ -14,7 +14,7 @@ export function TooltipExample() {
 }
 ```
 
-## Public Tooltip properties in 3.4.1
+## Public Tooltip properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

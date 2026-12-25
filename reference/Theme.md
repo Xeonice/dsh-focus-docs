@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / Theme
+# Kijun 3.5.0 / Theme
 
 Use `Theme` from `@douglas-agent/kijun` with React 19. Apply light or dark mode to a component tree.
 
@@ -25,7 +25,7 @@ export function ThemedApp({
 }
 ```
 
-## Public Theme properties in 3.4.1
+## Public Theme properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

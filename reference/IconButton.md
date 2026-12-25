@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / IconButton
+# Kijun 3.5.0 / IconButton
 
 Use `IconButton` from `@douglas-agent/kijun` with React 19. Give an icon-only action a name that screen readers can announce.
 
@@ -18,7 +18,7 @@ export function IconButtonExample({ act }: { act: () => void }) {
 }
 ```
 
-## Public IconButton properties in 3.4.1
+## Public IconButton properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

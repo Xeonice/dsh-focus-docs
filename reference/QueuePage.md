@@ -1,6 +1,6 @@
-# Kijun 3.4.1 / QueuePage
+# Kijun 3.5.0 / QueuePage
 
-Use `QueuePage` from `@douglas-agent/kijun` with React 19. Use a searchable page queue with a 19px heading, independently scrolling details and controlled selection. Key the reading position by scope and item. Use SplitView for embedded queues.
+Use `QueuePage` from `@douglas-agent/kijun` with React 19. Use a searchable page queue with a 19px heading, independently scrolling details and controlled selection. Key the reading position by scope and item. One filter sits beside the search field and several get their own row. A string group heading renders as h2. Use SplitView for embedded queues.
 
 ## QueuePage example
 
@@ -36,7 +36,7 @@ export function Inbox() {
 }
 ```
 
-## Public QueuePage properties in 3.4.1
+## Public QueuePage properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -66,7 +66,7 @@ Confirm inherited props and related types against the installed declarations. Di
 
 ## Check QueuePage locally
 
-Storybook IDs: `kijun-queuepage--default`, `kijun-queuepage--evidence`, `kijun-queuepage--position`.
+Storybook IDs: `kijun-queuepage--default`, `kijun-queuepage--filters`, `kijun-queuepage--evidence`, `kijun-queuepage--position`.
 
 ```sh
 npx --no-install kijun show QueuePage --json

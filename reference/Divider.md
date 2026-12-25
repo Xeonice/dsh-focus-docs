@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / Divider
+# Kijun 3.5.0 / Divider
 
 Use `Divider` from `@douglas-agent/kijun` with React 19. Separate adjacent content groups.
 
@@ -14,7 +14,7 @@ export function DividerExample() {
 }
 ```
 
-## Public Divider properties in 3.4.1
+## Public Divider properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

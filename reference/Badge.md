@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / Badge
+# Kijun 3.5.0 / Badge
 
 Use `Badge` from `@douglas-agent/kijun` with React 19. Display a count with an accessible description.
 
@@ -14,7 +14,7 @@ export function BadgeExample() {
 }
 ```
 
-## Public Badge properties in 3.4.1
+## Public Badge properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / QueryTable
+# Kijun 3.5.0 / QueryTable
 
 Use `QueryTable` from `@douglas-agent/kijun` with React 19. Search, sort and paginate a local list. Pass remote.total with the current server page to skip all local transformations. The application owns requests.
 
@@ -22,7 +22,7 @@ export function QueryTableExample() {
 }
 ```
 
-## Public QueryTable properties in 3.4.1
+## Public QueryTable properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

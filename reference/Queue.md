@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / Queue
+# Kijun 3.5.0 / Queue
 
 Use `Queue` from `@douglas-agent/kijun` with React 19. Select by stable ID. Distinguish duplicate names with a short resource alias, applicant and ticket. Keep meta to one time and use statusPlacement="end" for an intact status. Clear search, filters and selection on scope changes. A changing selection must never retarget an open approval.
 
@@ -44,7 +44,7 @@ export function InspectQueue() {
 }
 ```
 
-## Public Queue properties in 3.4.1
+## Public Queue properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

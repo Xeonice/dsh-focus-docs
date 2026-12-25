@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / App
+# Kijun 3.5.0 / App
 
 Use `App` from `@douglas-agent/kijun` with React 19. Provide application-scoped feedback surfaces.
 
@@ -14,7 +14,7 @@ export function AppExample() {
 }
 ```
 
-## Public App properties in 3.4.1
+## Public App properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

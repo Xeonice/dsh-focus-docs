@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / Button
+# Kijun 3.5.0 / Button
 
 Use `Button` from `@douglas-agent/kijun` with React 19. Trigger a primary, secondary, quiet or dangerous action. Disable duplicate submissions during loading. Declare aria-haspopup="dialog" on a dialog opener to restore focus after a pointer click even in WebKit.
 
@@ -18,7 +18,7 @@ export function SaveAction({ saving, save }: { saving: boolean; save: () => void
 }
 ```
 
-## Public Button properties in 3.4.1
+## Public Button properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

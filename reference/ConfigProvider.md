@@ -1,4 +1,4 @@
-# Kijun 3.4.1 / ConfigProvider
+# Kijun 3.5.0 / ConfigProvider
 
 Use `ConfigProvider` from `@douglas-agent/kijun` with React 19. Share interface defaults across an application or local preview.
 
@@ -18,7 +18,7 @@ export function ConfigProviderExample() {
 }
 ```
 
-## Public ConfigProvider properties in 3.4.1
+## Public ConfigProvider properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

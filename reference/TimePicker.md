@@ -1,6 +1,6 @@
-# Kijun 3.4.1 / TimePicker
+# Kijun 3.5.0 / TimePicker
 
-Use `TimePicker` from `@douglas-agent/kijun` with React 19. Select a time of day.
+Use `TimePicker` from `@douglas-agent/kijun` with React 19. Select a time of day with the system picker. Show the time zone beside it.
 
 ## TimePicker example
 
@@ -14,7 +14,7 @@ export function TimePickerExample() {
 }
 ```
 
-## Public TimePicker properties in 3.4.1
+## Public TimePicker properties in 3.5.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
