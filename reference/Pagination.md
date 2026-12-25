@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / Pagination
+# Kijun 3.4.1 / Pagination
 
 Use `Pagination` from `@douglas-agent/kijun` with React 19. Move through pages of items.
 
@@ -14,7 +14,7 @@ export function PaginationExample() {
 }
 ```
 
-## Public Pagination properties in 3.4.0
+## Public Pagination properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / PageHeader
+# Kijun 3.4.1 / PageHeader
 
 Use `PageHeader` from `@douglas-agent/kijun` with React 19. Set one 23px main heading on a content page. Include an optional return link, status and actions. QueuePage owns its smaller heading.
 
@@ -16,7 +16,7 @@ export function PageHeaderExample() {
 }
 ```
 
-## Public PageHeader properties in 3.4.0
+## Public PageHeader properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

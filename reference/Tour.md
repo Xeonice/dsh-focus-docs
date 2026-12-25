@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / Tour
+# Kijun 3.4.1 / Tour
 
 Use `Tour` from `@douglas-agent/kijun` with React 19. Explain parts of an existing interface in sequence.
 
@@ -22,7 +22,7 @@ export function TourExample() {
 }
 ```
 
-## Public Tour properties in 3.4.0
+## Public Tour properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

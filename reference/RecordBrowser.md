@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / RecordBrowser
+# Kijun 3.4.1 / RecordBrowser
 
 Use `RecordBrowser` from `@douglas-agent/kijun` with React 19. Select records with the keyboard and inspect one summary. Filter in the application and restore focus on return.
 
@@ -29,7 +29,7 @@ export function RecordBrowserExample() {
 }
 ```
 
-## Public RecordBrowser properties in 3.4.0
+## Public RecordBrowser properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

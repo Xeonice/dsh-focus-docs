@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / EvidenceBlock
+# Kijun 3.4.1 / EvidenceBlock
 
 Use `EvidenceBlock` from `@douglas-agent/kijun` with React 19. Show redacted text, logs or a diff. Copy errors stay visible and long evidence scrolls locally with the keyboard.
 
@@ -14,7 +14,7 @@ export function EvidenceBlockExample() {
 }
 ```
 
-## Public EvidenceBlock properties in 3.4.0
+## Public EvidenceBlock properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / AutoComplete
+# Kijun 3.4.1 / AutoComplete
 
 Use `AutoComplete` from `@douglas-agent/kijun` with React 19. Suggest known values while the user types.
 
@@ -22,7 +22,7 @@ export function AutoCompleteExample() {
 }
 ```
 
-## Public AutoComplete properties in 3.4.0
+## Public AutoComplete properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

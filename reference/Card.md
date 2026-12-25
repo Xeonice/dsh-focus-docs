@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / Card
+# Kijun 3.4.1 / Card
 
 Use `Card` from `@douglas-agent/kijun` with React 19. Group related information in one surface.
 
@@ -14,7 +14,7 @@ export function CardExample() {
 }
 ```
 
-## Public Card properties in 3.4.0
+## Public Card properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

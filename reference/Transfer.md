@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / Transfer
+# Kijun 3.4.1 / Transfer
 
 Use `Transfer` from `@douglas-agent/kijun` with React 19. Move selected entries between two collections.
 
@@ -22,7 +22,7 @@ export function TransferExample() {
 }
 ```
 
-## Public Transfer properties in 3.4.0
+## Public Transfer properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / Flex
+# Kijun 3.4.1 / Flex
 
 Use `Flex` from `@douglas-agent/kijun` with React 19. Align controls on one axis. Use as="span" inside a Button for non-interactive inline labels. Check the visible text color on the actual selected background in both themes.
 
@@ -19,7 +19,7 @@ export function FlexExample() {
 }
 ```
 
-## Public Flex properties in 3.4.0
+## Public Flex properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

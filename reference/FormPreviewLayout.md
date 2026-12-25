@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / FormPreviewLayout
+# Kijun 3.4.1 / FormPreviewLayout
 
 Use `FormPreviewLayout` from `@douglas-agent/kijun` with React 19. Supply named fields and a read-only preview. Return a promise for busy locking and use errorField for the first invalid field. Cancel never submits.
 
@@ -30,7 +30,7 @@ export function FormPreviewLayoutExample({ act }: { act: () => void }) {
 }
 ```
 
-## Public FormPreviewLayout properties in 3.4.0
+## Public FormPreviewLayout properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

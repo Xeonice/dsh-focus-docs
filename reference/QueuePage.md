@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / QueuePage
+# Kijun 3.4.1 / QueuePage
 
 Use `QueuePage` from `@douglas-agent/kijun` with React 19. Use a searchable page queue with a 19px heading, independently scrolling details and controlled selection. Key the reading position by scope and item. Use SplitView for embedded queues.
 
@@ -36,7 +36,7 @@ export function Inbox() {
 }
 ```
 
-## Public QueuePage properties in 3.4.0
+## Public QueuePage properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

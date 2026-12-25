@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / Dropdown
+# Kijun 3.4.1 / Dropdown
 
 Use `Dropdown` from `@douglas-agent/kijun` with React 19. Present a list of actions from a labelled trigger.
 
@@ -26,7 +26,7 @@ export function DropdownExample() {
 }
 ```
 
-## Public Dropdown properties in 3.4.0
+## Public Dropdown properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

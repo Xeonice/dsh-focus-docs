@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / Message
+# Kijun 3.4.1 / Message
 
 Use `Message` from `@douglas-agent/kijun` with React 19. Give immediate feedback about a short action.
 
@@ -14,7 +14,7 @@ export function MessageExample() {
 }
 ```
 
-## Public Message properties in 3.4.0
+## Public Message properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

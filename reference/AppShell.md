@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / AppShell
+# Kijun 3.4.1 / AppShell
 
 Use `AppShell` from `@douglas-agent/kijun` with React 19. Mount one workspace or administration frame per application. Navigation, resizing, the narrow drawer and the account trigger share one layout. Omit this frame in a hosted page.
 
@@ -22,7 +22,7 @@ export function AppShellExample() {
 }
 ```
 
-## Public AppShell properties in 3.4.0
+## Public AppShell properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / ReviewLayout
+# Kijun 3.4.1 / ReviewLayout
 
 Use `ReviewLayout` from `@douglas-agent/kijun` with React 19. Navigate pending items and inspect evidence, actions and results. Restore focus after removing a trigger. Projects determine permissions and effects.
 
@@ -28,7 +28,7 @@ export function ReviewLayoutExample() {
 }
 ```
 
-## Public ReviewLayout properties in 3.4.0
+## Public ReviewLayout properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

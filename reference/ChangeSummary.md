@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / ChangeSummary
+# Kijun 3.4.1 / ChangeSummary
 
 Use `ChangeSummary` from `@douglas-agent/kijun` with React 19. Compare redacted fields by row. Preserve missing, empty, zero and false. Use EvidenceBlock for code.
 
@@ -14,7 +14,7 @@ export function ChangeSummaryExample() {
 }
 ```
 
-## Public ChangeSummary properties in 3.4.0
+## Public ChangeSummary properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

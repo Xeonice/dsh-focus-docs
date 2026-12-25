@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / ResizeHandle
+# Kijun 3.4.1 / ResizeHandle
 
 Use `ResizeHandle` from `@douglas-agent/kijun` with React 19. Resize a pane within bounds with a reset value.
 
@@ -28,7 +28,7 @@ export function ResizeHandleExample() {
 }
 ```
 
-## Public ResizeHandle properties in 3.4.0
+## Public ResizeHandle properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / Result
+# Kijun 3.4.1 / Result
 
 Use `Result` from `@douglas-agent/kijun` with React 19. Summarize the outcome of a completed process.
 
@@ -14,7 +14,7 @@ export function ResultExample() {
 }
 ```
 
-## Public Result properties in 3.4.0
+## Public Result properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

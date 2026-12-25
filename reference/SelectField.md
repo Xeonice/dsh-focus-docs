@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / SelectField
+# Kijun 3.4.1 / SelectField
 
 Use `SelectField` from `@douglas-agent/kijun` with React 19. Pick one value from a fixed set using native option children.
 
@@ -19,7 +19,7 @@ export function SelectFieldExample() {
 }
 ```
 
-## Public SelectField properties in 3.4.0
+## Public SelectField properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

@@ -1,4 +1,4 @@
-# Kijun 3.4.0 workflow recipes for agents
+# Kijun 3.4.1 workflow recipes for agents
 
 Use the local version of @douglas-agent/kijun for implementation. The public docs cover shared behavior. Product-specific permissions, private rules and real transactions belong in the host application.
 
@@ -46,7 +46,7 @@ npx --no-install kijun init src --dry-run
 
 ## Verify the indexed component release
 
-Ask Context7 for the Kijun release fingerprint in /xeonice/kijun-docs. Compare it with reference/release.md at tag v3.4.0. The Sync Context7 job verifies this fingerprint after publication. If the indexed version differs from the installed version, use the local CLI and type declarations for the project. Choose the draft example for persistent input and the typed example for one-time confirmation.
+Ask Context7 for the Kijun release fingerprint in /xeonice/kijun-docs. Compare it with reference/release.md at tag v3.4.1. The Sync Context7 job verifies this fingerprint after publication. If the indexed version differs from the installed version, use the local CLI and type declarations for the project. Choose the draft example for persistent input and the typed example for one-time confirmation.
 
 ```sh
 npm ls @douglas-agent/kijun --depth=0

@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / SegmentedControl
+# Kijun 3.4.1 / SegmentedControl
 
 Use `SegmentedControl` from `@douglas-agent/kijun` with React 19. Switch between a short set of mutually exclusive filters.
 
@@ -26,7 +26,7 @@ export function SegmentedControlExample() {
 }
 ```
 
-## Public SegmentedControl properties in 3.4.0
+## Public SegmentedControl properties in 3.4.1
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

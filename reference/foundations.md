@@ -1,4 +1,4 @@
-# Kijun 3.4.0 / Shared design rules
+# Kijun 3.4.1 / Shared design rules
 
 Use the same monochrome hierarchy in the workspace and administration screens. Reserve semantic color for state and accompany it with text. Use the installed Theme component for light and dark mode. Never override token values or rely on internal class names.
 
@@ -25,8 +25,8 @@ Check visual tokens, accessible names, focus and controlled inputs before buildi
 
 Token | Light | Dark
 --- | --- | ---
-`--ah-font-sans` | `-apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif` | `-apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif`
-`--ah-font-mono` | `"Geist Mono", "SFMono-Regular", "Consolas", monospace` | `"Geist Mono", "SFMono-Regular", "Consolas", monospace`
+`--ah-font-sans` | `-apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif, "Noto Sans CJK SC", "Source Han Sans SC"` | `-apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif, "Noto Sans CJK SC", "Source Han Sans SC"`
+`--ah-font-mono` | `"Geist Mono", "SFMono-Regular", "Consolas", monospace, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC"` | `"Geist Mono", "SFMono-Regular", "Consolas", monospace, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC"`
 `--ah-line-body` | `1.5` | `1.5`
 `--ah-line-heading` | `1.3` | `1.3`
 `--ah-line-compact` | `1.35` | `1.35`
