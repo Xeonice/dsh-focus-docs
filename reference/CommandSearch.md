@@ -1,4 +1,4 @@
-# Kijun 3.2.0 / CommandSearch
+# Kijun 3.4.0 / CommandSearch
 
 Use `CommandSearch` from `@douglas-agent/kijun` with React 19. Search visible commands and select one result.
 
@@ -27,7 +27,7 @@ export function CommandSearchExample({ act }: { act: (id: string) => void }) {
 }
 ```
 
-## Public CommandSearch properties in 3.2.0
+## Public CommandSearch properties in 3.4.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

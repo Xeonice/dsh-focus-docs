@@ -1,4 +1,4 @@
-# Kijun 3.2.0 / Shared design rules
+# Kijun 3.4.0 / Shared design rules
 
 Use the same monochrome hierarchy in the workspace and administration screens. Reserve semantic color for state and accompany it with text. Use the installed Theme component for light and dark mode. Never override token values or rely on internal class names.
 
@@ -19,7 +19,7 @@ npx --no-install kijun token queue-selected --json
 
 ## Review a change
 
-Keep the selected object visible while reviewing its evidence. Show the affected scope and recovery options. Separate approval from execution. Cancel without submitting. Preserve drafts if dismissal would discard edits. Check mouse, keyboard, both themes, narrow screens, errors and disabled states.
+Check visual tokens, accessible names, focus and controlled inputs before building. Verify pointer and keyboard interaction, dismissal, both themes, narrow screens, errors and disabled states in the browser. Each application defines and tests its own business rules.
 
 ## Semantic tokens
 
@@ -220,7 +220,7 @@ Token | Light | Dark
 `--ah-context-width` | `clamp(var(--ah-context-min), 21vw, var(--ah-context-max))` | `clamp(var(--ah-context-min), 21vw, var(--ah-context-max))`
 `--ah-panel-py` | `clamp(22px, 2.25vw, 38px)` | `clamp(22px, 2.25vw, 38px)`
 `--ah-panel-px` | `clamp(24px, 3.1vw, 64px)` | `clamp(24px, 3.1vw, 64px)`
-`--ah-detail-p` | `clamp(18px, 1.8vw, 29px)` | `clamp(18px, 1.8vw, 29px)`
+`--ah-detail-p` | `clamp(18px, 1.8cqi, 29px)` | `clamp(18px, 1.8cqi, 29px)`
 `--ah-queue-selected-shadow` | `inset 0 0 0 1px color-mix(in srgb, var(--ah-text-primary) 4%, transparent)` | `inset 0 0 0 1px color-mix(in srgb, var(--ah-text-primary) 4%, transparent)`
 `--ah-avatar-1` | `linear-gradient(135deg, #434343, #101010)` | `linear-gradient(135deg, #434343, #101010)`
 `--ah-avatar-2` | `linear-gradient(135deg, #fafafa, #dedede)` | `linear-gradient(135deg, #fafafa, #dedede)`

@@ -1,4 +1,4 @@
-# Kijun 3.2.0 / Popover
+# Kijun 3.4.0 / Popover
 
 Use `Popover` from `@douglas-agent/kijun` with React 19. Show contextual information near a trigger.
 
@@ -18,7 +18,7 @@ export function PopoverExample() {
 }
 ```
 
-## Public Popover properties in 3.2.0
+## Public Popover properties in 3.4.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

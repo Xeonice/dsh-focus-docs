@@ -1,4 +1,4 @@
-# Kijun 3.2.0 / Layout
+# Kijun 3.4.0 / Layout
 
 Use `Layout` from `@douglas-agent/kijun` with React 19. Arrange content within an application shell.
 
@@ -14,7 +14,7 @@ export function LayoutExample() {
 }
 ```
 
-## Public Layout properties in 3.2.0
+## Public Layout properties in 3.4.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

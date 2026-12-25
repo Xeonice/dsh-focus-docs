@@ -1,4 +1,4 @@
-# Kijun 3.2.0 / Tag
+# Kijun 3.4.0 / Tag
 
 Use `Tag` from `@douglas-agent/kijun` with React 19. Show a compact category or attribute.
 
@@ -14,7 +14,7 @@ export function TagExample() {
 }
 ```
 
-## Public Tag properties in 3.2.0
+## Public Tag properties in 3.4.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

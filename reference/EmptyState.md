@@ -1,4 +1,4 @@
-# Kijun 3.2.0 / EmptyState
+# Kijun 3.4.0 / EmptyState
 
 Use `EmptyState` from `@douglas-agent/kijun` with React 19. Explain why a view is empty and offer a useful next step.
 
@@ -14,7 +14,7 @@ export function EmptyStateExample() {
 }
 ```
 
-## Public EmptyState properties in 3.2.0
+## Public EmptyState properties in 3.4.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

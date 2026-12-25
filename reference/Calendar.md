@@ -1,4 +1,4 @@
-# Kijun 3.2.0 / Calendar
+# Kijun 3.4.0 / Calendar
 
 Use `Calendar` from `@douglas-agent/kijun` with React 19. Browse dates in a calendar view.
 
@@ -14,7 +14,7 @@ export function CalendarExample() {
 }
 ```
 
-## Public Calendar properties in 3.2.0
+## Public Calendar properties in 3.4.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

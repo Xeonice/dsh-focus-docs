@@ -1,4 +1,4 @@
-# Kijun 3.2.0 / Form
+# Kijun 3.4.0 / Form
 
 Use `Form` from `@douglas-agent/kijun` with React 19. Group inputs, validation and submission in a labelled form.
 
@@ -18,7 +18,7 @@ export function FormExample({ act }: { act: () => void }) {
 }
 ```
 
-## Public Form properties in 3.2.0
+## Public Form properties in 3.4.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
@@ -26,6 +26,7 @@ Confirm inherited props and related types against the installed declarations. Di
 - `children` (required) accepts `ReactNode`.
 - `submitLabel` (optional) accepts `ReactNode`. Default: `'保存'`.
 - `submitDisabled` (optional) accepts `boolean`. Default: `false`.
+- `submitOpensDialog` (optional) accepts `boolean`. Default: `false`.
 - `className` (optional) accepts `string`. Default: `''`.
 - `loading` (optional) accepts `boolean`. Default: `false`.
 - `onSubmit` (optional) accepts `(data: FormData) => void`.

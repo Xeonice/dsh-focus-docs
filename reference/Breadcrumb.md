@@ -1,4 +1,4 @@
-# Kijun 3.2.0 / Breadcrumb
+# Kijun 3.4.0 / Breadcrumb
 
 Use `Breadcrumb` from `@douglas-agent/kijun` with React 19. Show the hierarchy leading to the current page.
 
@@ -14,7 +14,7 @@ export function BreadcrumbExample() {
 }
 ```
 
-## Public Breadcrumb properties in 3.2.0
+## Public Breadcrumb properties in 3.4.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

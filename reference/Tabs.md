@@ -1,4 +1,4 @@
-# Kijun 3.2.0 / Tabs
+# Kijun 3.4.0 / Tabs
 
 Use `Tabs` from `@douglas-agent/kijun` with React 19. Switch related views of the same entity without losing context.
 
@@ -26,7 +26,7 @@ export function TabsExample() {
 }
 ```
 
-## Public Tabs properties in 3.2.0
+## Public Tabs properties in 3.4.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

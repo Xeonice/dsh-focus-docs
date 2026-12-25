@@ -1,6 +1,6 @@
-# Kijun 3.2.0 / Notice
+# Kijun 3.4.0 / Notice
 
-Use `Notice` from `@douglas-agent/kijun` with React 19. Explain the impact of an event near the affected content.
+Use `Notice` from `@douglas-agent/kijun` with React 19. Explain the impact of an event near the affected content. Put a related button in action so it can wrap separately from the message.
 
 ## Notice example
 
@@ -14,7 +14,7 @@ export function NoticeExample() {
 }
 ```
 
-## Public Notice properties in 3.2.0
+## Public Notice properties in 3.4.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 

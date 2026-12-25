@@ -1,4 +1,4 @@
-# Kijun 3.2.0 / SplitView
+# Kijun 3.4.0 / SplitView
 
 Use `SplitView` from `@douglas-agent/kijun` with React 19. Connect Queue controls to the detail panel ID. Stack at 890px of container width. Full home pages stack at 950px of viewport width. Check long code diffs for document scroll at 951 and 1024px. For filtered approval expiry see kijun-splitview--filtered-approval. For read-only keyboard access see kijun-splitview--read-only. Test Tab, PageDown and End to the last detail even without enabled actions.
 
@@ -18,10 +18,11 @@ export function SplitViewExample() {
 }
 ```
 
-## Public SplitView properties in 3.2.0
+## Public SplitView properties in 3.4.0
 
 Confirm inherited props and related types against the installed declarations. Discriminated unions may require a combination of options.
 
+- `panelRef` (optional) accepts `Ref<HTMLElement> | undefined`.
 - `panelId` (optional) accepts `string`.
 - `classNames` (optional) accepts `{ queue?: string | undefined; panel?: string | undefined; }`.
 - `queue` (required) accepts `ReactNode`.
